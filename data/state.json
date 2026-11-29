@@ -1,5 +1,5 @@
 {
- "updated": 1795899799516,
+ "updated": 1795917516119,
  "riskPct": 0.5,
  "daily": {
   "max": 4,
@@ -93,14 +93,14 @@
    "sym": "USDCHF=X",
    "tf": "1h",
    "strat": "Stagionalità oraria 25/120 SL3/TP4.5 ATR",
-   "dir": "LONG",
-   "action": "MERCATO CHIUSO",
-   "since": 1795816799999,
+   "dir": "FLAT",
+   "action": "FLAT",
+   "since": 1795827539999,
    "price": 0.8356999754905701,
-   "entry": 0.8360000252723694,
-   "sl": 0.8328112229655452,
-   "tp": 0.8407832287326057,
-   "size": 131.1,
+   "entry": null,
+   "sl": null,
+   "tp": null,
+   "size": null,
    "news": {
     "score": 0,
     "heads": []
@@ -113,8 +113,8 @@
    },
    "stage": "osservazione",
    "proof": {
-    "n": 5,
-    "avgR": 0.03
+    "n": 6,
+    "avgR": -0.01
    },
    "key": "USDCHF=X-1h-tod-25-120-3-4.5",
    "risk": 0.5,
@@ -128,7 +128,7 @@
    "dir": "SHORT",
    "action": "ATTIVO",
    "since": 1795219199999,
-   "price": 1.3107362985610962,
+   "price": 1.3098777532577515,
    "entry": 1.3086435794830322,
    "sl": 1.317144388762997,
    "tp": 1.2916419609231027,
@@ -192,7 +192,7 @@
    "dir": "FLAT",
    "action": "FLAT (SL/TP colpito)",
    "since": 1795795199999,
-   "price": 550.42,
+   "price": 551.8,
    "entry": null,
    "sl": null,
    "tp": null,
@@ -283,10 +283,10 @@
   }
  ],
  "paper": {
-  "n": 46,
-  "wr": 0.457,
+  "n": 47,
+  "wr": 0.447,
   "avgR": -0.04,
-  "sumPct": 9.68
+  "sumPct": 9.62
  },
  "recent": [
   {
@@ -300,9 +300,13 @@
    "tp": 0.8407832287326057,
    "slPct": 0.381,
    "t0": 1795816799999,
-   "status": "open",
+   "status": "signal",
    "news": 0,
-   "blackout": false
+   "blackout": false,
+   "exit": 0.8356999754905701,
+   "t1": 1795917514552,
+   "pct": -0.06,
+   "r": -0.16
   },
   {
    "id": "USDCHF=X-1h-1795723199999",
