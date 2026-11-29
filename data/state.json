@@ -1,5 +1,5 @@
 {
- "updated": 1795954367346,
+ "updated": 1795977908998,
  "riskPct": 0.5,
  "daily": {
   "max": 4,
@@ -87,7 +87,7 @@
  "blackout": null,
  "minPaper": 10,
  "scannedAt": "2026-11-29T12:03:15.323Z",
- "briefing": "Sentiment delle ultime 6 ore (modello FinBERT) – BNB: neutro (+0.13).",
+ "briefing": null,
  "signals": [
   {
    "sym": "GBPUSD=X",
@@ -125,14 +125,14 @@
    "sym": "USDCHF=X",
    "tf": "1h",
    "strat": "Stagionalità oraria 25/120 SL3/TP4.5 ATR",
-   "dir": "FLAT",
-   "action": "FLAT",
-   "since": 1795827539999,
+   "dir": "LONG",
+   "action": "MERCATO CHIUSO",
+   "since": 1795816799999,
    "price": 0.8356999754905701,
-   "entry": null,
-   "sl": null,
-   "tp": null,
-   "size": null,
+   "entry": 0.8360000252723694,
+   "sl": 0.8328112229655452,
+   "tp": 0.8407832287326057,
+   "size": 131.1,
    "news": {
     "score": 0,
     "heads": []
@@ -224,16 +224,14 @@
    "dir": "FLAT",
    "action": "FLAT (SL/TP colpito)",
    "since": 1795795199999,
-   "price": 547.4,
+   "price": 559.67,
    "entry": null,
    "sl": null,
    "tp": null,
    "size": null,
    "news": {
-    "score": -1,
-    "heads": [
-     "Pots Money IBS exploit drains $5.71M in USDT on BNB Chain"
-    ]
+    "score": 0,
+    "heads": []
    },
    "bt": {
     "wrTest": 0.65,
@@ -249,12 +247,7 @@
    "key": "BNBUSDT-1h-rsi-35-70-1.5-2",
    "risk": 0.5,
    "strength": 0,
-   "conf": null,
-   "llm": {
-    "score": 0.13,
-    "risk": "low",
-    "note": "sentiment +0.13 su 1 titoli"
-   }
+   "conf": null
   },
   {
    "sym": "EURUSD=X",
