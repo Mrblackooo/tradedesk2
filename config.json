@@ -27,25 +27,6 @@
  },
  "watch": [
   {
-   "sym": "USDCHF=X",
-   "tf": "1h",
-   "st": "tod",
-   "a": 25,
-   "b": 120,
-   "ks": 3,
-   "kt": 4.5,
-   "lo": false,
-   "active": true,
-   "adopted": "2026-11-15T11:02:35.719Z",
-   "bt": {
-    "wrTest": 0.676,
-    "t": 5.01,
-    "n": 423,
-    "sharpeTest": 6.27
-   },
-   "tested": "2026-11-28T11:54:12.492Z"
-  },
-  {
    "sym": "GBPUSD=X",
    "tf": "1d",
    "st": "sma",
@@ -58,11 +39,30 @@
    "adopted": "2026-11-10T11:19:16.405Z",
    "bt": {
     "wrTest": 0.522,
-    "t": 1.78,
+    "t": 1.8,
     "n": 23,
     "sharpeTest": 1.1
    },
-   "tested": "2026-11-28T11:54:12.494Z"
+   "tested": "2026-11-29T12:03:15.321Z"
+  },
+  {
+   "sym": "USDCHF=X",
+   "tf": "1h",
+   "st": "tod",
+   "a": 25,
+   "b": 120,
+   "ks": 3,
+   "kt": 4.5,
+   "lo": false,
+   "active": true,
+   "adopted": "2026-11-15T11:02:35.719Z",
+   "bt": {
+    "wrTest": 0.679,
+    "t": 5.21,
+    "n": 421,
+    "sharpeTest": 6.43
+   },
+   "tested": "2026-11-29T12:03:15.323Z"
   },
   {
    "sym": "GC=F",
@@ -76,31 +76,12 @@
    "active": true,
    "adopted": "2026-10-19T08:59:52.211Z",
    "bt": {
-    "wrTest": 0.439,
-    "t": 2.02,
-    "n": 157,
-    "sharpeTest": 3.07
+    "wrTest": 0.434,
+    "t": 1.88,
+    "n": 159,
+    "sharpeTest": 2.86
    },
-   "tested": "2026-11-28T11:54:12.494Z"
-  },
-  {
-   "sym": "BNBUSDT",
-   "tf": "1h",
-   "st": "rsi",
-   "a": 35,
-   "b": 70,
-   "ks": 1.5,
-   "kt": 2,
-   "lo": false,
-   "active": true,
-   "adopted": "2026-11-16T11:31:22.670Z",
-   "bt": {
-    "wrTest": 0.65,
-    "t": 1.69,
-    "n": 20,
-    "sharpeTest": 3.48
-   },
-   "tested": "2026-11-28T11:54:12.494Z"
+   "tested": "2026-11-29T12:03:15.323Z"
   },
   {
    "sym": "CL=F",
@@ -119,7 +100,26 @@
     "n": 18,
     "sharpeTest": 3.74
    },
-   "tested": "2026-11-28T11:54:12.494Z"
+   "tested": "2026-11-29T12:03:15.323Z"
+  },
+  {
+   "sym": "BNBUSDT",
+   "tf": "1h",
+   "st": "rsi",
+   "a": 35,
+   "b": 70,
+   "ks": 1.5,
+   "kt": 2,
+   "lo": false,
+   "active": true,
+   "adopted": "2026-11-16T11:31:22.670Z",
+   "bt": {
+    "wrTest": 0.65,
+    "t": 1.69,
+    "n": 20,
+    "sharpeTest": 3.48
+   },
+   "tested": "2026-11-29T12:03:15.323Z"
   },
   {
    "sym": "EURUSD=X",
@@ -133,17 +133,17 @@
    "active": true,
    "adopted": "2026-11-03T10:58:04.367Z",
    "bt": {
-    "wrTest": 0.5,
-    "t": 1.44,
-    "n": 28,
-    "sharpeTest": 1.98
+    "wrTest": 0.519,
+    "t": 1.59,
+    "n": 27,
+    "sharpeTest": 2.16
    },
-   "tested": "2026-11-28T11:54:12.494Z"
+   "tested": "2026-11-29T12:03:15.323Z"
   }
  ],
- "scannedAt": "2026-11-28T11:54:12.494Z",
+ "scannedAt": "2026-11-29T12:03:15.323Z",
  "basket": {
-  "updated": 1795867191604,
+  "updated": 1795954188127,
   "entries": 0,
   "perDay": 0,
   "label": "",
@@ -153,10 +153,10 @@
     "basket": "crypto",
     "tf": "15m",
     "label": "RSI 20/80 SL2/TP3 ATR",
-    "t": 0.08,
-    "trades": 379,
+    "t": 0.01,
+    "trades": 375,
     "breadth": [
-     20,
+     25,
      50
     ],
     "ok": false,
@@ -171,8 +171,8 @@
     "basket": "crypto",
     "tf": "30m",
     "label": "RSI 20/65 SL3/TP4.5 ATR",
-    "t": 1.36,
-    "trades": 409,
+    "t": 1.25,
+    "trades": 410,
     "breadth": [
      40,
      60
@@ -189,8 +189,8 @@
     "basket": "crypto",
     "tf": "1h",
     "label": "RSI 30/75 SL3/TP4.5 ATR",
-    "t": 3.02,
-    "trades": 182,
+    "t": 3.04,
+    "trades": 183,
     "breadth": [
      40,
      70
@@ -205,17 +205,17 @@
    {
     "basket": "forex",
     "tf": "1h",
-    "label": "Momentum 80/10 SL2/TP3 ATR",
-    "t": 2.33,
-    "trades": 155,
+    "label": "RSI nel trend 30/200 SL1.5/TP3 ATR",
+    "t": 2.5,
+    "trades": 122,
     "breadth": [
      60,
-     60
+     90
     ],
     "ok": false,
     "why": [
      "non significativa nel periodo di scelta",
-     "non significativa nel test"
+     "pochi trade nel test"
     ],
     "perDay": null
    }
