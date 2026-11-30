@@ -1,5 +1,5 @@
 {
- "updated": 1795954361873,
+ "updated": 1796047171809,
  "feePct": 0.05,
  "strategies": [],
  "report": [
@@ -17,7 +17,7 @@
     "wr": 0.583,
     "n": 12,
     "t": 0.48,
-    "costR": 0.543
+    "costR": 0.541
    },
    "ok": false,
    "why": [
@@ -42,7 +42,7 @@
     "wr": 0.571,
     "n": 7,
     "t": 0.33,
-    "costR": 0.392
+    "costR": 0.391
    },
    "ok": false,
    "why": [
@@ -78,17 +78,17 @@
    "sym": "ETHUSDT",
    "tf": "5m",
    "candles": 60000,
-   "atrPct": 0.169,
+   "atrPct": 0.17,
    "best": {
     "st": "rsi",
     "a": 25,
     "b": 80,
     "ks": 1.5,
     "kt": 3,
-    "wr": 0.464,
-    "n": 28,
-    "t": 0.3,
-    "costR": 0.394
+    "wr": 0.444,
+    "n": 27,
+    "t": 0.12,
+    "costR": 0.393
    },
    "ok": false,
    "why": [
@@ -135,7 +135,7 @@
     "wr": 0.302,
     "n": 53,
     "t": -2.73,
-    "costR": 0.223
+    "costR": 0.222
    },
    "ok": false,
    "why": [
@@ -147,7 +147,7 @@
    "sym": "SOLUSDT",
    "tf": "5m",
    "candles": 60000,
-   "atrPct": 0.212,
+   "atrPct": 0.213,
    "best": {
     "st": "rsi",
     "a": 20,
@@ -157,7 +157,7 @@
     "wr": 0.286,
     "n": 7,
     "t": 0.28,
-    "costR": 0.314
+    "costR": 0.312
    },
    "ok": false,
    "why": [
@@ -192,7 +192,7 @@
    "sym": "SOLUSDT",
    "tf": "30m",
    "candles": 60000,
-   "atrPct": 0.785,
+   "atrPct": 0.784,
    "best": {
     "st": "rsi",
     "a": 20,
@@ -202,7 +202,7 @@
     "wr": 0.455,
     "n": 33,
     "t": 1.18,
-    "costR": 0.127
+    "costR": 0.128
    },
    "ok": false,
    "why": [
@@ -214,7 +214,7 @@
    "sym": "XRPUSDT",
    "tf": "5m",
    "candles": 60000,
-   "atrPct": 0.199,
+   "atrPct": 0.2,
    "best": {
     "st": "rsi",
     "a": 25,
@@ -224,7 +224,7 @@
     "wr": 0.6,
     "n": 10,
     "t": 0.34,
-    "costR": 0.628
+    "costR": 0.625
    },
    "ok": false,
    "why": [
@@ -243,10 +243,10 @@
     "a": 15,
     "b": 80,
     "ks": 1.5,
-    "kt": 2,
-    "wr": 0.643,
+    "kt": 3,
+    "wr": 0.429,
     "n": 14,
-    "t": 1.71,
+    "t": 0.53,
     "costR": 0.159
    },
    "ok": false,
@@ -259,7 +259,7 @@
    "sym": "XRPUSDT",
    "tf": "30m",
    "candles": 60000,
-   "atrPct": 0.618,
+   "atrPct": 0.619,
    "best": {
     "st": "rsi",
     "a": 30,

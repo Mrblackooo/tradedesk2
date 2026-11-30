@@ -1,12 +1,12 @@
 {
- "updated": 1796031912882,
+ "updated": 1796047174283,
  "riskPct": 0.5,
  "daily": {
   "max": 4,
   "used": 0
  },
  "basket": {
-  "updated": 1795954188127,
+  "updated": 1796047016478,
   "entries": 0,
   "perDay": 0,
   "label": "",
@@ -16,10 +16,10 @@
     "basket": "crypto",
     "tf": "15m",
     "label": "RSI 20/80 SL2/TP3 ATR",
-    "t": 0.01,
-    "trades": 375,
+    "t": 0.12,
+    "trades": 366,
     "breadth": [
-     25,
+     15,
      50
     ],
     "ok": false,
@@ -34,11 +34,11 @@
     "basket": "crypto",
     "tf": "30m",
     "label": "RSI 20/65 SL3/TP4.5 ATR",
-    "t": 1.25,
-    "trades": 410,
+    "t": 1.65,
+    "trades": 413,
     "breadth": [
-     40,
-     60
+     45,
+     65
     ],
     "ok": false,
     "why": [
@@ -52,10 +52,10 @@
     "basket": "crypto",
     "tf": "1h",
     "label": "RSI 30/75 SL3/TP4.5 ATR",
-    "t": 3.04,
-    "trades": 183,
+    "t": 3.33,
+    "trades": 175,
     "breadth": [
-     40,
+     30,
      70
     ],
     "ok": false,
@@ -68,17 +68,17 @@
    {
     "basket": "forex",
     "tf": "1h",
-    "label": "RSI nel trend 30/200 SL1.5/TP3 ATR",
-    "t": 2.5,
-    "trades": 122,
+    "label": "Momentum 80/10 SL2/TP3 ATR",
+    "t": 2.3,
+    "trades": 155,
     "breadth": [
      60,
-     90
+     60
     ],
     "ok": false,
     "why": [
      "non significativa nel periodo di scelta",
-     "pochi trade nel test"
+     "non significativa nel test"
     ],
     "perDay": null
    }
@@ -86,7 +86,7 @@
  },
  "blackout": null,
  "minPaper": 10,
- "scannedAt": "2026-11-29T12:03:15.323Z",
+ "scannedAt": "2026-11-30T13:51:14.869Z",
  "briefing": null,
  "signals": [
   {
@@ -96,7 +96,7 @@
    "dir": "SHORT",
    "action": "ATTIVO",
    "since": 1795219199999,
-   "price": 1.3079760074615479,
+   "price": 1.3037809133529663,
    "entry": 1.3086435794830322,
    "sl": 1.317144388762997,
    "tp": 1.2916419609231027,
@@ -106,10 +106,10 @@
     "heads": []
    },
    "bt": {
-    "wrTest": 0.522,
-    "t": 1.8,
+    "wrTest": 0.565,
+    "t": 1.9,
     "n": 23,
-    "sharpeTest": 1.1
+    "sharpeTest": 1.16
    },
    "stage": "osservazione",
    "proof": {
@@ -128,7 +128,7 @@
    "dir": "FLAT",
    "action": "FLAT",
    "since": 1796000399999,
-   "price": 0.8393999934196472,
+   "price": 0.8403699994087219,
    "entry": null,
    "sl": null,
    "tp": null,
@@ -138,10 +138,10 @@
     "heads": []
    },
    "bt": {
-    "wrTest": 0.679,
-    "t": 5.21,
+    "wrTest": 0.677,
+    "t": 5.01,
     "n": 421,
-    "sharpeTest": 6.43
+    "sharpeTest": 6.25
    },
    "stage": "osservazione",
    "proof": {
@@ -160,7 +160,7 @@
    "dir": "FLAT",
    "action": "FLAT (SL/TP colpito)",
    "since": 1795996799999,
-   "price": 3684,
+   "price": 3656.300048828125,
    "entry": null,
    "sl": null,
    "tp": null,
@@ -170,10 +170,10 @@
     "heads": []
    },
    "bt": {
-    "wrTest": 0.434,
-    "t": 1.88,
-    "n": 159,
-    "sharpeTest": 2.86
+    "wrTest": 0.442,
+    "t": 2.19,
+    "n": 156,
+    "sharpeTest": 3.37
    },
    "stage": "osservazione",
    "proof": {
@@ -192,20 +192,20 @@
    "dir": "LONG",
    "action": "ATTIVO",
    "since": 1795640399999,
-   "price": 84.4000015258789,
+   "price": 84.30000305175781,
    "entry": 84.12999725341797,
-   "sl": 82.01192771665045,
-   "tp": 87.30710155856926,
+   "sl": 82.01192772021432,
+   "tp": 87.30710155322346,
    "size": 19.9,
    "news": {
     "score": 0,
     "heads": []
    },
    "bt": {
-    "wrTest": 0.722,
-    "t": 2.87,
+    "wrTest": 0.778,
+    "t": 2.98,
     "n": 18,
-    "sharpeTest": 3.74
+    "sharpeTest": 3.84
    },
    "stage": "osservazione",
    "proof": {
@@ -224,7 +224,7 @@
    "dir": "FLAT",
    "action": "FLAT (SL/TP colpito)",
    "since": 1795795199999,
-   "price": 551.55,
+   "price": 550.31,
    "entry": null,
    "sl": null,
    "tp": null,
@@ -256,7 +256,7 @@
    "dir": "FLAT",
    "action": "FLAT (SL/TP colpito)",
    "since": 1794329999999,
-   "price": 1.0917030572891235,
+   "price": 1.089680790901184,
    "entry": null,
    "sl": null,
    "tp": null,
@@ -266,10 +266,10 @@
     "heads": []
    },
    "bt": {
-    "wrTest": 0.519,
-    "t": 1.59,
-    "n": 27,
-    "sharpeTest": 2.16
+    "wrTest": 0.5,
+    "t": 1.41,
+    "n": 28,
+    "sharpeTest": 1.96
    },
    "stage": "osservazione",
    "proof": {
