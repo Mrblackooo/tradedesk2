@@ -1,9 +1,9 @@
 {
- "updated": 1796079428099,
+ "updated": 1796125377658,
  "riskPct": 0.5,
  "daily": {
   "max": 4,
-  "used": 2
+  "used": 0
  },
  "basket": {
   "updated": 1796047016478,
@@ -96,7 +96,7 @@
    "dir": "SHORT",
    "action": "ATTIVO",
    "since": 1795219199999,
-   "price": 1.3044612407684326,
+   "price": 1.3070358037948608,
    "entry": 1.3086435794830322,
    "sl": 1.317144388762997,
    "tp": 1.2916419609231027,
@@ -125,14 +125,14 @@
    "sym": "USDCHF=X",
    "tf": "1h",
    "strat": "Stagionalità oraria 25/120 SL3/TP4.5 ATR",
-   "dir": "LONG",
-   "action": "ATTIVO",
-   "since": 1796075999999,
-   "price": 0.8409500122070312,
-   "entry": 0.8402400016784668,
-   "sl": 0.8367035463318457,
-   "tp": 0.8455446846983984,
-   "size": 118.8,
+   "dir": "FLAT",
+   "action": "FLAT",
+   "since": 1796083199999,
+   "price": 0.840399980545044,
+   "entry": null,
+   "sl": null,
+   "tp": null,
+   "size": null,
    "news": {
     "score": 0,
     "heads": []
@@ -145,7 +145,7 @@
    },
    "stage": "osservazione",
    "proof": {
-    "n": 6,
+    "n": 7,
     "avgR": -0.01
    },
    "key": "USDCHF=X-1h-tod-25-120-3-4.5",
@@ -160,7 +160,7 @@
    "dir": "SHORT",
    "action": "ATTIVO",
    "since": 1796072399999,
-   "price": 3653.199951171875,
+   "price": 3690.300048828125,
    "entry": 3651.60009765625,
    "sl": 3693.435707776843,
    "tp": 3567.9288774150637,
@@ -192,7 +192,7 @@
    "dir": "LONG",
    "action": "ATTIVO",
    "since": 1795640399999,
-   "price": 82.51000213623047,
+   "price": 83.27999877929688,
    "entry": 84.12999725341797,
    "sl": 82.01192771665045,
    "tp": 87.30710155856926,
@@ -224,7 +224,7 @@
    "dir": "FLAT",
    "action": "FLAT (SL/TP colpito)",
    "since": 1795795199999,
-   "price": 554.15,
+   "price": 565.2,
    "entry": null,
    "sl": null,
    "tp": null,
@@ -256,7 +256,7 @@
    "dir": "FLAT",
    "action": "FLAT (SL/TP colpito)",
    "since": 1794329999999,
-   "price": 1.0884946584701538,
+   "price": 1.0921800136566162,
    "entry": null,
    "sl": null,
    "tp": null,
@@ -283,10 +283,10 @@
   }
  ],
  "paper": {
-  "n": 47,
-  "wr": 0.447,
+  "n": 48,
+  "wr": 0.438,
   "avgR": -0.04,
-  "sumPct": 9.62
+  "sumPct": 9.61
  },
  "recent": [
   {
@@ -315,9 +315,13 @@
    "tp": 0.8455446846983984,
    "slPct": 0.421,
    "t0": 1796075999999,
-   "status": "open",
+   "status": "signal",
    "news": 0,
-   "blackout": false
+   "blackout": false,
+   "exit": 0.840399980545044,
+   "t1": 1796125376369,
+   "pct": -0.005,
+   "r": -0.01
   },
   {
    "id": "USDCHF=X-1h-1795816799999",
