@@ -1,12 +1,12 @@
 {
- "updated": 1796445684406,
+ "updated": 1796472733553,
  "riskPct": 0.5,
  "daily": {
   "max": 4,
   "used": 0
  },
  "basket": {
-  "updated": 1796358647299,
+  "updated": 1796472602035,
   "entries": 0,
   "perDay": 0,
   "label": "",
@@ -16,10 +16,10 @@
     "basket": "crypto",
     "tf": "15m",
     "label": "RSI 20/80 SL2/TP3 ATR",
-    "t": 0.05,
-    "trades": 363,
+    "t": -0.02,
+    "trades": 356,
     "breadth": [
-     20,
+     25,
      50
     ],
     "ok": false,
@@ -33,17 +33,18 @@
    {
     "basket": "crypto",
     "tf": "30m",
-    "label": "RSI 20/65 SL3/TP4.5 ATR",
-    "t": 1.14,
-    "trades": 415,
+    "label": "RSI nel trend 30/200 SL2/TP3 ATR",
+    "t": 1.1,
+    "trades": 209,
     "breadth": [
-     60,
-     65
+     25,
+     55
     ],
     "ok": false,
     "why": [
      "non significativa nel periodo di scelta",
-     "non significativa nel test"
+     "non significativa nel test",
+     "funziona solo su pochi asset"
     ],
     "perDay": null
    },
@@ -51,10 +52,10 @@
     "basket": "crypto",
     "tf": "1h",
     "label": "RSI 30/75 SL3/TP4.5 ATR",
-    "t": 3.72,
-    "trades": 162,
+    "t": 3.45,
+    "trades": 160,
     "breadth": [
-     25,
+     40,
      70
     ],
     "ok": false,
@@ -85,9 +86,73 @@
  },
  "blackout": null,
  "minPaper": 10,
- "scannedAt": "2026-12-04T04:25:51.986Z",
+ "scannedAt": "2026-12-05T12:05:01.130Z",
  "briefing": null,
  "signals": [
+  {
+   "sym": "USDCHF=X",
+   "tf": "1h",
+   "strat": "Stagionalità oraria 25/120 SL3/TP4.5 ATR",
+   "dir": "LONG",
+   "action": "MERCATO CHIUSO",
+   "since": 1796421599999,
+   "price": 0.8521999716758728,
+   "entry": 0.8521999716758728,
+   "sl": 0.848258324663937,
+   "tp": 0.8581124421937765,
+   "size": 108.1,
+   "news": {
+    "score": 0,
+    "heads": []
+   },
+   "bt": {
+    "wrTest": 0.668,
+    "t": 4.99,
+    "n": 422,
+    "sharpeTest": 5.99
+   },
+   "stage": "osservazione",
+   "proof": {
+    "n": 8,
+    "avgR": -0.07
+   },
+   "key": "USDCHF=X-1h-tod-25-120-3-4.5",
+   "risk": 0.5,
+   "strength": 0,
+   "conf": null
+  },
+  {
+   "sym": "GC=F",
+   "tf": "1h",
+   "strat": "Incrocio SMA 15/30 SL2/TP4 ATR",
+   "dir": "FLAT",
+   "action": "FLAT (SL/TP colpito)",
+   "since": 1796392799999,
+   "price": 3783.300048828125,
+   "entry": null,
+   "sl": null,
+   "tp": null,
+   "size": null,
+   "news": {
+    "score": 0,
+    "heads": []
+   },
+   "bt": {
+    "wrTest": 0.434,
+    "t": 1.99,
+    "n": 159,
+    "sharpeTest": 3.04
+   },
+   "stage": "osservazione",
+   "proof": {
+    "n": 7,
+    "avgR": -0.35
+   },
+   "key": "GC=F-1h-sma-15-30-2-4",
+   "risk": 0.5,
+   "strength": 0,
+   "conf": null
+  },
   {
    "sym": "GBPUSD=X",
    "tf": "1d",
@@ -106,9 +171,9 @@
    },
    "bt": {
     "wrTest": 0.565,
-    "t": 2.01,
+    "t": 2,
     "n": 23,
-    "sharpeTest": 1.23
+    "sharpeTest": 1.22
    },
    "stage": "osservazione",
    "proof": {
@@ -121,65 +186,33 @@
    "conf": null
   },
   {
-   "sym": "USDCHF=X",
+   "sym": "BNBUSDT",
    "tf": "1h",
-   "strat": "Stagionalità oraria 25/120 SL3/TP4.5 ATR",
-   "dir": "LONG",
-   "action": "MERCATO CHIUSO",
-   "since": 1796421599999,
-   "price": 0.8521999716758728,
-   "entry": 0.8521999716758728,
-   "sl": 0.848258324663937,
-   "tp": 0.8581124421937765,
-   "size": 108.1,
+   "strat": "RSI 35/70 SL1.5/TP2 ATR",
+   "dir": "FLAT",
+   "action": "FLAT (SL/TP colpito)",
+   "since": 1795795199999,
+   "price": 428.99,
+   "entry": null,
+   "sl": null,
+   "tp": null,
+   "size": null,
    "news": {
     "score": 0,
     "heads": []
    },
    "bt": {
-    "wrTest": 0.67,
-    "t": 5.01,
-    "n": 421,
-    "sharpeTest": 6.03
+    "wrTest": 0.647,
+    "t": 1.47,
+    "n": 17,
+    "sharpeTest": 3
    },
    "stage": "osservazione",
    "proof": {
-    "n": 8,
-    "avgR": -0.07
+    "n": 0,
+    "avgR": null
    },
-   "key": "USDCHF=X-1h-tod-25-120-3-4.5",
-   "risk": 0.5,
-   "strength": 0,
-   "conf": null
-  },
-  {
-   "sym": "GC=F",
-   "tf": "1h",
-   "strat": "Incrocio SMA 15/30 SL2/TP4 ATR",
-   "dir": "LONG",
-   "action": "MERCATO CHIUSO",
-   "since": 1796425197999,
-   "price": 3783.300048828125,
-   "entry": 3783.300048828125,
-   "sl": 3732.8952153922182,
-   "tp": 3884.109715699938,
-   "size": 37.5,
-   "news": {
-    "score": 0,
-    "heads": []
-   },
-   "bt": {
-    "wrTest": 0.434,
-    "t": 1.98,
-    "n": 159,
-    "sharpeTest": 3.04
-   },
-   "stage": "osservazione",
-   "proof": {
-    "n": 6,
-    "avgR": -0.26
-   },
-   "key": "GC=F-1h-sma-15-30-2-4",
+   "key": "BNBUSDT-1h-rsi-35-70-1.5-2",
    "risk": 0.5,
    "strength": 0,
    "conf": null
@@ -201,10 +234,10 @@
     "heads": []
    },
    "bt": {
-    "wrTest": 0.778,
-    "t": 3.2,
-    "n": 18,
-    "sharpeTest": 4.03
+    "wrTest": 0.737,
+    "t": 3.07,
+    "n": 19,
+    "sharpeTest": 3.95
    },
    "stage": "osservazione",
    "proof": {
@@ -212,38 +245,6 @@
     "avgR": 1.47
    },
    "key": "CL=F-1h-brk-80-0-3-4.5",
-   "risk": 0.5,
-   "strength": 0,
-   "conf": null
-  },
-  {
-   "sym": "BNBUSDT",
-   "tf": "1h",
-   "strat": "RSI 35/70 SL1.5/TP2 ATR",
-   "dir": "FLAT",
-   "action": "FLAT (SL/TP colpito)",
-   "since": 1795795199999,
-   "price": 432.56,
-   "entry": null,
-   "sl": null,
-   "tp": null,
-   "size": null,
-   "news": {
-    "score": 0,
-    "heads": []
-   },
-   "bt": {
-    "wrTest": 0.684,
-    "t": 1.93,
-    "n": 19,
-    "sharpeTest": 3.87
-   },
-   "stage": "osservazione",
-   "proof": {
-    "n": 0,
-    "avgR": null
-   },
-   "key": "BNBUSDT-1h-rsi-35-70-1.5-2",
    "risk": 0.5,
    "strength": 0,
    "conf": null
@@ -282,10 +283,10 @@
   }
  ],
  "paper": {
-  "n": 50,
-  "wr": 0.42,
-  "avgR": -0.07,
-  "sumPct": 8.17
+  "n": 51,
+  "wr": 0.412,
+  "avgR": -0.08,
+  "sumPct": 7.14
  },
  "recent": [
   {
@@ -299,9 +300,13 @@
    "tp": 3904.4886469462,
    "slPct": 1.105,
    "t0": 1796425197999,
-   "status": "open",
+   "status": "signal",
    "news": 0,
-   "blackout": false
+   "blackout": false,
+   "exit": 3783.300048828125,
+   "t1": 1796472732653,
+   "pct": -1.023,
+   "r": -0.93
   },
   {
    "id": "USDCHF=X-1h-1796421599999",
