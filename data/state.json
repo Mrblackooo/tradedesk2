@@ -1,5 +1,5 @@
 {
- "updated": 1796835781469,
+ "updated": 1796844205368,
  "riskPct": 0.5,
  "daily": {
   "max": 4,
@@ -84,7 +84,11 @@
    }
   ]
  },
- "blackout": null,
+ "blackout": {
+  "title": "Federal Funds Rate",
+  "country": "USD",
+  "t": 1796842800000
+ },
  "minPaper": 10,
  "scannedAt": "2026-12-09T16:53:37.264Z",
  "briefing": null,
@@ -94,9 +98,9 @@
    "tf": "1d",
    "strat": "Incrocio SMA 15/30 SL1/TP2 ATR",
    "dir": "SHORT",
-   "action": "ATTIVO",
+   "action": "IN ATTESA (evento macro)",
    "since": 1795219199999,
-   "price": 1.3042571544647217,
+   "price": 1.2983640432357788,
    "entry": 1.3086435794830322,
    "sl": 1.317144388762997,
    "tp": 1.2916419609231027,
@@ -128,7 +132,7 @@
    "dir": "FLAT",
    "action": "FLAT",
    "since": 1796774399999,
-   "price": 0.8541399836540222,
+   "price": 0.858269989490509,
    "entry": null,
    "sl": null,
    "tp": null,
@@ -158,12 +162,12 @@
    "tf": "1h",
    "strat": "Incrocio SMA 15/30 SL2/TP4 ATR",
    "dir": "LONG",
-   "action": "ATTIVO",
+   "action": "IN ATTESA (evento macro)",
    "since": 1796831999999,
-   "price": 3816,
+   "price": 3752.199951171875,
    "entry": 3823.10009765625,
-   "sl": 3788.0052304112473,
-   "tp": 3893.2898321462553,
+   "sl": 3788.0132480943967,
+   "tp": 3893.273796779957,
    "size": 54.5,
    "news": {
     "score": 0,
@@ -177,8 +181,8 @@
    },
    "stage": "osservazione",
    "proof": {
-    "n": 8,
-    "avgR": -0.44
+    "n": 9,
+    "avgR": -0.51
    },
    "key": "GC=F-1h-sma-15-30-2-4",
    "risk": 0.5,
@@ -190,9 +194,9 @@
    "tf": "1h",
    "strat": "RSI 35/70 SL1.5/TP2 ATR",
    "dir": "SHORT",
-   "action": "ATTIVO",
+   "action": "IN ATTESA (evento macro)",
    "since": 1796828399999,
-   "price": 462.42,
+   "price": 451.99,
    "entry": 464.61,
    "sl": 471.84427708808107,
    "tp": 454.964297215892,
@@ -224,7 +228,7 @@
    "dir": "FLAT",
    "action": "FLAT (SL/TP colpito)",
    "since": 1796608799999,
-   "price": 82.20999908447266,
+   "price": 82.38999938964844,
    "entry": null,
    "sl": null,
    "tp": null,
@@ -256,7 +260,7 @@
    "dir": "FLAT",
    "action": "FLAT (SL/TP colpito)",
    "since": 1794329999999,
-   "price": 1.0876659154891968,
+   "price": 1.0827198028564453,
    "entry": null,
    "sl": null,
    "tp": null,
@@ -283,10 +287,10 @@
   }
  ],
  "paper": {
-  "n": 55,
-  "wr": 0.4,
-  "avgR": -0.09,
-  "sumPct": 5.81
+  "n": 56,
+  "wr": 0.393,
+  "avgR": -0.11,
+  "sumPct": 4.83
  },
  "recent": [
   {
@@ -300,9 +304,13 @@
    "tp": 3893.2898321462553,
    "slPct": 0.918,
    "t0": 1796831999999,
-   "status": "open",
+   "status": "sl",
    "news": 0,
-   "blackout": false
+   "blackout": false,
+   "exit": 3788.0052304112473,
+   "t1": 1796842800000,
+   "pct": -0.978,
+   "r": -1.07
   },
   {
    "id": "USDCHF=X-1h-1796759999999",
