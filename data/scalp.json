@@ -1,5 +1,5 @@
 {
- "updated": 1796835778994,
+ "updated": 1796927656185,
  "feePct": 0.05,
  "strategies": [],
  "report": [
@@ -7,7 +7,7 @@
    "sym": "BTCUSDT",
    "tf": "5m",
    "candles": 60000,
-   "atrPct": 0.128,
+   "atrPct": 0.129,
    "best": {
     "st": "rsi",
     "a": 15,
@@ -16,8 +16,8 @@
     "kt": 3,
     "wr": 0.4,
     "n": 25,
-    "t": 0.91,
-    "costR": 0.52
+    "t": 0.86,
+    "costR": 0.518
    },
    "ok": false,
    "why": [
@@ -77,17 +77,17 @@
    "sym": "ETHUSDT",
    "tf": "5m",
    "candles": 60000,
-   "atrPct": 0.176,
+   "atrPct": 0.177,
    "best": {
     "st": "rsi",
     "a": 25,
     "b": 75,
     "ks": 1.5,
     "kt": 3,
-    "wr": 0.339,
-    "n": 59,
-    "t": -0.29,
-    "costR": 0.378
+    "wr": 0.333,
+    "n": 60,
+    "t": -0.37,
+    "costR": 0.376
    },
    "ok": false,
    "why": [
@@ -102,7 +102,7 @@
    "sym": "ETHUSDT",
    "tf": "15m",
    "candles": 60000,
-   "atrPct": 0.402,
+   "atrPct": 0.403,
    "best": {
     "st": "rsi",
     "a": 15,
@@ -147,17 +147,17 @@
    "sym": "SOLUSDT",
    "tf": "5m",
    "candles": 60000,
-   "atrPct": 0.219,
+   "atrPct": 0.22,
    "best": {
     "st": "rsi",
     "a": 20,
     "b": 85,
-    "ks": 0.8,
-    "kt": 1.2,
-    "wr": 0.667,
+    "ks": 1.5,
+    "kt": 3,
+    "wr": 0.333,
     "n": 6,
-    "t": 1.08,
-    "costR": 0.57
+    "t": 0.4,
+    "costR": 0.303
    },
    "ok": false,
    "why": [
@@ -214,7 +214,7 @@
    "sym": "XRPUSDT",
    "tf": "5m",
    "candles": 60000,
-   "atrPct": 0.206,
+   "atrPct": 0.207,
    "best": {
     "st": "rsi",
     "a": 25,
@@ -224,7 +224,7 @@
     "wr": 0.5,
     "n": 12,
     "t": 0.08,
-    "costR": 0.484
+    "costR": 0.482
    },
    "ok": false,
    "why": [
@@ -237,7 +237,7 @@
    "sym": "XRPUSDT",
    "tf": "15m",
    "candles": 60000,
-   "atrPct": 0.42,
+   "atrPct": 0.421,
    "best": {
     "st": "rsi",
     "a": 15,
@@ -259,7 +259,7 @@
    "sym": "XRPUSDT",
    "tf": "30m",
    "candles": 60000,
-   "atrPct": 0.621,
+   "atrPct": 0.622,
    "best": {
     "st": "rsi",
     "a": 25,
