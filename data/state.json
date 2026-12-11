@@ -1,5 +1,5 @@
 {
- "updated": 1796927659245,
+ "updated": 1796954278596,
  "riskPct": 0.5,
  "daily": {
   "max": 4,
@@ -96,7 +96,7 @@
    "dir": "SHORT",
    "action": "ATTIVO",
    "since": 1795219199999,
-   "price": 1.2931424379348755,
+   "price": 1.2917560338974,
    "entry": 1.3086435794830322,
    "sl": 1.317144388762997,
    "tp": 1.2916419609231027,
@@ -113,8 +113,8 @@
    },
    "stage": "osservazione",
    "proof": {
-    "n": 0,
-    "avgR": null
+    "n": 1,
+    "avgR": 1.96
    },
    "key": "GBPUSD=X-1d-sma-15-30-1-2",
    "risk": 0.5,
@@ -127,8 +127,8 @@
    "strat": "Stagionalità oraria 30/60 SL1.5/TP2 ATR",
    "dir": "FLAT",
    "action": "FLAT",
-   "since": 1796860799999,
-   "price": 0.8637700080871582,
+   "since": 1796950799999,
+   "price": 0.8633700013160706,
    "entry": null,
    "sl": null,
    "tp": null,
@@ -160,7 +160,7 @@
    "dir": "FLAT",
    "action": "FLAT (SL/TP colpito)",
    "since": 1796846399999,
-   "price": 443.35,
+   "price": 443.51,
    "entry": null,
    "sl": null,
    "tp": null,
@@ -192,7 +192,7 @@
    "dir": "FLAT",
    "action": "FLAT (SL/TP colpito)",
    "since": 1796911199999,
-   "price": 3746.300048828125,
+   "price": 3681.60009765625,
    "entry": null,
    "sl": null,
    "tp": null,
@@ -224,7 +224,7 @@
    "dir": "FLAT",
    "action": "FLAT (SL/TP colpito)",
    "since": 1796608799999,
-   "price": 81.77999877929688,
+   "price": 80.83999633789062,
    "entry": null,
    "sl": null,
    "tp": null,
@@ -256,7 +256,7 @@
    "dir": "FLAT",
    "action": "FLAT (SL/TP colpito)",
    "since": 1794329999999,
-   "price": 1.079214334487915,
+   "price": 1.078283429145813,
    "entry": null,
    "sl": null,
    "tp": null,
@@ -283,10 +283,10 @@
   }
  ],
  "paper": {
-  "n": 56,
-  "wr": 0.393,
-  "avgR": -0.11,
-  "sumPct": 4.83
+  "n": 57,
+  "wr": 0.404,
+  "avgR": -0.07,
+  "sumPct": 6.11
  },
  "recent": [
   {
@@ -547,9 +547,13 @@
    "tp": 1.2916419609231027,
    "slPct": 0.65,
    "t0": 1795219199999,
-   "status": "open",
+   "status": "tp",
    "news": 0,
-   "blackout": false
+   "blackout": false,
+   "exit": 1.2916419609231027,
+   "t1": 1796947200000,
+   "pct": 1.275,
+   "r": 1.96
   },
   {
    "id": "USDCHF=X-1h-1795118399999",
