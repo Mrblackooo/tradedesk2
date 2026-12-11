@@ -1,12 +1,12 @@
 {
- "updated": 1797011955008,
+ "updated": 1797018736901,
  "riskPct": 0.5,
  "daily": {
   "max": 4,
   "used": 0
  },
  "basket": {
-  "updated": 1796927464755,
+  "updated": 1797018567124,
   "entries": 0,
   "perDay": 0,
   "label": "",
@@ -16,10 +16,10 @@
     "basket": "crypto",
     "tf": "15m",
     "label": "RSI 20/80 SL2/TP3 ATR",
-    "t": 0.15,
-    "trades": 362,
+    "t": 0.18,
+    "trades": 361,
     "breadth": [
-     30,
+     25,
      50
     ],
     "ok": false,
@@ -34,11 +34,11 @@
     "basket": "crypto",
     "tf": "30m",
     "label": "RSI 20/80 SL3/TP4.5 ATR",
-    "t": 1.21,
-    "trades": 184,
+    "t": 1.12,
+    "trades": 182,
     "breadth": [
-     35,
-     50
+     30,
+     45
     ],
     "ok": false,
     "why": [
@@ -52,11 +52,11 @@
     "basket": "crypto",
     "tf": "1h",
     "label": "RSI 30/75 SL3/TP4.5 ATR",
-    "t": 2.9,
-    "trades": 154,
+    "t": 2.87,
+    "trades": 155,
     "breadth": [
-     35,
-     75
+     40,
+     85
     ],
     "ok": false,
     "why": [
@@ -69,8 +69,8 @@
     "basket": "forex",
     "tf": "1h",
     "label": "RSI nel trend 30/200 SL1.5/TP2 ATR",
-    "t": 2.98,
-    "trades": 112,
+    "t": 3.16,
+    "trades": 111,
     "breadth": [
      60,
      80
@@ -86,41 +86,9 @@
  },
  "blackout": null,
  "minPaper": 10,
- "scannedAt": "2026-12-10T18:24:16.859Z",
+ "scannedAt": "2026-12-11T19:43:21.199Z",
  "briefing": null,
  "signals": [
-  {
-   "sym": "GBPUSD=X",
-   "tf": "1d",
-   "strat": "Incrocio SMA 15/30 SL1/TP2 ATR",
-   "dir": "SHORT",
-   "action": "ATTIVO",
-   "since": 1795219199999,
-   "price": 1.2904391288757324,
-   "entry": 1.3086435794830322,
-   "sl": 1.317144388762997,
-   "tp": 1.2916419609231027,
-   "size": 77,
-   "news": {
-    "score": 0,
-    "heads": []
-   },
-   "bt": {
-    "wrTest": 0.565,
-    "t": 2.03,
-    "n": 23,
-    "sharpeTest": 1.24
-   },
-   "stage": "osservazione",
-   "proof": {
-    "n": 1,
-    "avgR": 1.96
-   },
-   "key": "GBPUSD=X-1d-sma-15-30-1-2",
-   "risk": 0.5,
-   "strength": 0,
-   "conf": null
-  },
   {
    "sym": "USDCHF=X",
    "tf": "1h",
@@ -128,7 +96,7 @@
    "dir": "FLAT",
    "action": "FLAT",
    "since": 1796947199999,
-   "price": 0.8625400066375732,
+   "price": 0.862820029258728,
    "entry": null,
    "sl": null,
    "tp": null,
@@ -138,10 +106,10 @@
     "heads": []
    },
    "bt": {
-    "wrTest": 0.669,
-    "t": 5.75,
-    "n": 414,
-    "sharpeTest": 6.94
+    "wrTest": 0.667,
+    "t": 5.72,
+    "n": 415,
+    "sharpeTest": 6.88
    },
    "stage": "osservazione",
    "proof": {
@@ -160,7 +128,7 @@
    "dir": "FLAT",
    "action": "FLAT (SL/TP colpito)",
    "since": 1797004799999,
-   "price": 444.54,
+   "price": 443.86,
    "entry": null,
    "sl": null,
    "tp": null,
@@ -170,10 +138,10 @@
     "heads": []
    },
    "bt": {
-    "wrTest": 0.647,
-    "t": 1.51,
-    "n": 17,
-    "sharpeTest": 3.25
+    "wrTest": 0.667,
+    "t": 1.81,
+    "n": 18,
+    "sharpeTest": 3.8
    },
    "stage": "osservazione",
    "proof": {
@@ -186,45 +154,13 @@
    "conf": null
   },
   {
-   "sym": "GC=F",
-   "tf": "1h",
-   "strat": "Incrocio SMA 15/30 SL2/TP4 ATR",
-   "dir": "FLAT",
-   "action": "FLAT (SL/TP colpito)",
-   "since": 1796911199999,
-   "price": 3737.199951171875,
-   "entry": null,
-   "sl": null,
-   "tp": null,
-   "size": null,
-   "news": {
-    "score": 0,
-    "heads": []
-   },
-   "bt": {
-    "wrTest": 0.396,
-    "t": 1.01,
-    "n": 164,
-    "sharpeTest": 1.55
-   },
-   "stage": "osservazione",
-   "proof": {
-    "n": 9,
-    "avgR": -0.51
-   },
-   "key": "GC=F-1h-sma-15-30-2-4",
-   "risk": 0.5,
-   "strength": 0,
-   "conf": null
-  },
-  {
    "sym": "CL=F",
    "tf": "1h",
    "strat": "Breakout 80 SL3/TP4.5 ATR",
    "dir": "FLAT",
    "action": "FLAT (SL/TP colpito)",
    "since": 1796608799999,
-   "price": 77.13999938964844,
+   "price": 77.06999969482422,
    "entry": null,
    "sl": null,
    "tp": null,
@@ -256,7 +192,7 @@
    "dir": "FLAT",
    "action": "FLAT (SL/TP colpito)",
    "since": 1794329999999,
-   "price": 1.077702283859253,
+   "price": 1.078515887260437,
    "entry": null,
    "sl": null,
    "tp": null,
@@ -277,6 +213,70 @@
     "avgR": -1.1
    },
    "key": "EURUSD=X-1h-rsi-35-75-2-4",
+   "risk": 0.5,
+   "strength": 0,
+   "conf": null
+  },
+  {
+   "sym": "GBPUSD=X",
+   "tf": "1d",
+   "strat": "Incrocio SMA 15/30 SL1/TP2 ATR",
+   "dir": "SHORT",
+   "action": "ATTIVO",
+   "since": 1795219199999,
+   "price": 1.2914557456970215,
+   "entry": 1.3086435794830322,
+   "sl": 1.317144388762997,
+   "tp": 1.2916419609231027,
+   "size": 77,
+   "news": {
+    "score": 0,
+    "heads": []
+   },
+   "bt": {
+    "wrTest": 0.565,
+    "t": 2.05,
+    "n": 23,
+    "sharpeTest": 1.24
+   },
+   "stage": "osservazione",
+   "proof": {
+    "n": 1,
+    "avgR": 1.96
+   },
+   "key": "GBPUSD=X-1d-sma-15-30-1-2",
+   "risk": 0.5,
+   "strength": 0,
+   "conf": null
+  },
+  {
+   "sym": "LTCUSDT",
+   "tf": "1h",
+   "strat": "Incrocio SMA 20/50 SL1.5/TP3 ATR",
+   "dir": "FLAT",
+   "action": "FLAT (SL/TP colpito)",
+   "since": 1796993999999,
+   "price": 39.47,
+   "entry": null,
+   "sl": null,
+   "tp": null,
+   "size": null,
+   "news": {
+    "score": 0,
+    "heads": []
+   },
+   "bt": {
+    "wrTest": 0.579,
+    "t": 2.09,
+    "n": 38,
+    "sharpeTest": 4.2
+   },
+   "stage": "osservazione",
+   "proof": {
+    "n": 0,
+    "avgR": null
+   },
+   "key": "LTCUSDT-1h-sma-20-50-1.5-3",
    "risk": 0.5,
    "strength": 0,
    "conf": null
