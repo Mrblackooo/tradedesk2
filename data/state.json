@@ -1,12 +1,12 @@
 {
- "updated": 1797173913562,
+ "updated": 1797185006227,
  "riskPct": 0.5,
  "daily": {
   "max": 4,
   "used": 0
  },
  "basket": {
-  "updated": 1797100220348,
+  "updated": 1797184822608,
   "entries": 0,
   "perDay": 0,
   "label": "",
@@ -16,7 +16,7 @@
     "basket": "crypto",
     "tf": "15m",
     "label": "RSI 20/80 SL2/TP3 ATR",
-    "t": 0.16,
+    "t": 0.13,
     "trades": 359,
     "breadth": [
      20,
@@ -34,10 +34,10 @@
     "basket": "crypto",
     "tf": "30m",
     "label": "RSI 20/80 SL3/TP4.5 ATR",
-    "t": 1.14,
-    "trades": 182,
+    "t": 1.13,
+    "trades": 181,
     "breadth": [
-     20,
+     15,
      45
     ],
     "ok": false,
@@ -52,11 +52,11 @@
     "basket": "crypto",
     "tf": "1h",
     "label": "RSI 30/75 SL3/TP4.5 ATR",
-    "t": 2.69,
-    "trades": 152,
+    "t": 2.8,
+    "trades": 150,
     "breadth": [
      45,
-     80
+     85
     ],
     "ok": false,
     "why": [
@@ -86,7 +86,7 @@
  },
  "blackout": null,
  "minPaper": 10,
- "scannedAt": "2026-12-12T18:24:04.527Z",
+ "scannedAt": "2026-12-13T17:54:01.115Z",
  "briefing": null,
  "signals": [
   {
@@ -128,7 +128,7 @@
    "dir": "FLAT",
    "action": "FLAT (SL/TP colpito)",
    "since": 1797004799999,
-   "price": 450.88,
+   "price": 450.4,
    "entry": null,
    "sl": null,
    "tp": null,
@@ -160,7 +160,7 @@
    "dir": "FLAT",
    "action": "FLAT (SL/TP colpito)",
    "since": 1796993999999,
-   "price": 39.57,
+   "price": 39.82,
    "entry": null,
    "sl": null,
    "tp": null,

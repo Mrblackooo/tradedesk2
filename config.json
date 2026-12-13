@@ -43,7 +43,7 @@
     "n": 416,
     "sharpeTest": 6.87
    },
-   "tested": "2026-12-12T18:24:04.525Z"
+   "tested": "2026-12-13T17:54:01.113Z"
   },
   {
    "sym": "BNBUSDT",
@@ -62,7 +62,7 @@
     "n": 18,
     "sharpeTest": 3.8
    },
-   "tested": "2026-12-12T18:24:04.527Z"
+   "tested": "2026-12-13T17:54:01.114Z"
   },
   {
    "sym": "LTCUSDT",
@@ -81,7 +81,7 @@
     "n": 37,
     "sharpeTest": 4.64
    },
-   "tested": "2026-12-12T18:24:04.527Z"
+   "tested": "2026-12-13T17:54:01.114Z"
   },
   {
    "sym": "CL=F",
@@ -100,7 +100,7 @@
     "n": 19,
     "sharpeTest": 3.88
    },
-   "tested": "2026-12-12T18:24:04.527Z"
+   "tested": "2026-12-13T17:54:01.114Z"
   },
   {
    "sym": "EURUSD=X",
@@ -119,7 +119,7 @@
     "n": 25,
     "sharpeTest": 2.04
    },
-   "tested": "2026-12-12T18:24:04.527Z"
+   "tested": "2026-12-13T17:54:01.114Z"
   },
   {
    "sym": "GBPUSD=X",
@@ -138,12 +138,12 @@
     "n": 23,
     "sharpeTest": 1.24
    },
-   "tested": "2026-12-12T18:24:04.527Z"
+   "tested": "2026-12-13T17:54:01.115Z"
   }
  ],
- "scannedAt": "2026-12-12T18:24:04.527Z",
+ "scannedAt": "2026-12-13T17:54:01.115Z",
  "basket": {
-  "updated": 1797100220348,
+  "updated": 1797184822608,
   "entries": 0,
   "perDay": 0,
   "label": "",
@@ -153,7 +153,7 @@
     "basket": "crypto",
     "tf": "15m",
     "label": "RSI 20/80 SL2/TP3 ATR",
-    "t": 0.16,
+    "t": 0.13,
     "trades": 359,
     "breadth": [
      20,
@@ -171,10 +171,10 @@
     "basket": "crypto",
     "tf": "30m",
     "label": "RSI 20/80 SL3/TP4.5 ATR",
-    "t": 1.14,
-    "trades": 182,
+    "t": 1.13,
+    "trades": 181,
     "breadth": [
-     20,
+     15,
      45
     ],
     "ok": false,
@@ -189,11 +189,11 @@
     "basket": "crypto",
     "tf": "1h",
     "label": "RSI 30/75 SL3/TP4.5 ATR",
-    "t": 2.69,
-    "trades": 152,
+    "t": 2.8,
+    "trades": 150,
     "breadth": [
      45,
-     80
+     85
     ],
     "ok": false,
     "why": [
