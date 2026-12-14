@@ -38,12 +38,12 @@
    "active": true,
    "adopted": "2026-12-08T14:33:50.874Z",
    "bt": {
-    "wrTest": 0.668,
-    "t": 5.72,
-    "n": 416,
-    "sharpeTest": 6.87
+    "wrTest": 0.663,
+    "t": 5.62,
+    "n": 415,
+    "sharpeTest": 6.76
    },
-   "tested": "2026-12-13T17:54:01.113Z"
+   "tested": "2026-12-14T19:28:07.978Z"
   },
   {
    "sym": "BNBUSDT",
@@ -62,7 +62,7 @@
     "n": 18,
     "sharpeTest": 3.8
    },
-   "tested": "2026-12-13T17:54:01.114Z"
+   "tested": "2026-12-14T19:28:07.979Z"
   },
   {
    "sym": "LTCUSDT",
@@ -76,12 +76,12 @@
    "active": true,
    "adopted": "2026-12-11T19:43:21.198Z",
    "bt": {
-    "wrTest": 0.595,
-    "t": 2.31,
-    "n": 37,
-    "sharpeTest": 4.64
+    "wrTest": 0.579,
+    "t": 2.11,
+    "n": 38,
+    "sharpeTest": 4.33
    },
-   "tested": "2026-12-13T17:54:01.114Z"
+   "tested": "2026-12-14T19:28:07.979Z"
   },
   {
    "sym": "CL=F",
@@ -100,7 +100,7 @@
     "n": 19,
     "sharpeTest": 3.88
    },
-   "tested": "2026-12-13T17:54:01.114Z"
+   "tested": "2026-12-14T19:28:07.979Z"
   },
   {
    "sym": "EURUSD=X",
@@ -115,11 +115,11 @@
    "adopted": "2026-11-03T10:58:04.367Z",
    "bt": {
     "wrTest": 0.52,
-    "t": 1.45,
+    "t": 1.52,
     "n": 25,
-    "sharpeTest": 2.04
+    "sharpeTest": 2.12
    },
-   "tested": "2026-12-13T17:54:01.114Z"
+   "tested": "2026-12-14T19:28:07.979Z"
   },
   {
    "sym": "GBPUSD=X",
@@ -138,12 +138,12 @@
     "n": 23,
     "sharpeTest": 1.24
    },
-   "tested": "2026-12-13T17:54:01.115Z"
+   "tested": "2026-12-14T19:28:07.979Z"
   }
  ],
- "scannedAt": "2026-12-13T17:54:01.115Z",
+ "scannedAt": "2026-12-14T19:28:07.979Z",
  "basket": {
-  "updated": 1797184822608,
+  "updated": 1797276816877,
   "entries": 0,
   "perDay": 0,
   "label": "",
@@ -153,8 +153,8 @@
     "basket": "crypto",
     "tf": "15m",
     "label": "RSI 20/80 SL2/TP3 ATR",
-    "t": 0.13,
-    "trades": 359,
+    "t": 0.17,
+    "trades": 357,
     "breadth": [
      20,
      50
@@ -171,10 +171,10 @@
     "basket": "crypto",
     "tf": "30m",
     "label": "RSI 20/80 SL3/TP4.5 ATR",
-    "t": 1.13,
-    "trades": 181,
+    "t": 1.2,
+    "trades": 180,
     "breadth": [
-     15,
+     20,
      45
     ],
     "ok": false,
@@ -188,12 +188,12 @@
    {
     "basket": "crypto",
     "tf": "1h",
-    "label": "RSI 30/75 SL3/TP4.5 ATR",
-    "t": 2.8,
-    "trades": 150,
+    "label": "RSI 25/70 SL3/TP4.5 ATR",
+    "t": 2.62,
+    "trades": 221,
     "breadth": [
-     45,
-     85
+     50,
+     80
     ],
     "ok": false,
     "why": [
