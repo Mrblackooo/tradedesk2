@@ -1,12 +1,12 @@
 {
- "updated": 1797407936154,
+ "updated": 1797431929447,
  "riskPct": 0.5,
  "daily": {
   "max": 4,
   "used": 0
  },
  "basket": {
-  "updated": 1797376985835,
+  "updated": 1797431767922,
   "entries": 0,
   "perDay": 0,
   "label": "",
@@ -16,8 +16,8 @@
     "basket": "crypto",
     "tf": "15m",
     "label": "RSI 20/80 SL2/TP3 ATR",
-    "t": 0.01,
-    "trades": 361,
+    "t": -0.07,
+    "trades": 360,
     "breadth": [
      20,
      50
@@ -34,8 +34,8 @@
     "basket": "crypto",
     "tf": "30m",
     "label": "RSI 20/80 SL3/TP4.5 ATR",
-    "t": 1.32,
-    "trades": 182,
+    "t": 1.21,
+    "trades": 183,
     "breadth": [
      20,
      50
@@ -51,12 +51,12 @@
    {
     "basket": "crypto",
     "tf": "1h",
-    "label": "RSI 25/65 SL1.5/TP3 ATR",
-    "t": -1.35,
+    "label": "RSI 25/65 SL2/TP3 ATR",
+    "t": -0.53,
     "trades": 304,
     "breadth": [
-     70,
-     35
+     60,
+     45
     ],
     "ok": false,
     "why": [
@@ -69,10 +69,10 @@
     "basket": "forex",
     "tf": "1h",
     "label": "RSI nel trend 30/200 SL1.5/TP2 ATR",
-    "t": 3.02,
-    "trades": 108,
+    "t": 2.99,
+    "trades": 109,
     "breadth": [
-     70,
+     60,
      80
     ],
     "ok": false,
@@ -86,7 +86,7 @@
  },
  "blackout": null,
  "minPaper": 10,
- "scannedAt": "2026-12-15T23:17:03.925Z",
+ "scannedAt": "2026-12-16T14:30:21.109Z",
  "briefing": null,
  "signals": [
   {
@@ -96,7 +96,7 @@
    "dir": "FLAT",
    "action": "FLAT",
    "since": 1797375599999,
-   "price": 0.8708699941635132,
+   "price": 0.8710299730300903,
    "entry": null,
    "sl": null,
    "tp": null,
@@ -106,10 +106,10 @@
     "heads": []
    },
    "bt": {
-    "wrTest": 0.661,
-    "t": 5.45,
-    "n": 416,
-    "sharpeTest": 6.58
+    "wrTest": 0.656,
+    "t": 5.32,
+    "n": 413,
+    "sharpeTest": 6.43
    },
    "stage": "osservazione",
    "proof": {
@@ -125,23 +125,23 @@
    "sym": "LTCUSDT",
    "tf": "1h",
    "strat": "Incrocio SMA 20/50 SL1.5/TP3 ATR",
-   "dir": "LONG",
-   "action": "ATTIVO",
-   "since": 1797389999999,
-   "price": 42.46,
-   "entry": 42.12,
-   "sl": 41.02248106096195,
-   "tp": 44.3150378780761,
-   "size": 19.2,
+   "dir": "FLAT",
+   "action": "FLAT (SL/TP colpito)",
+   "since": 1797418799999,
+   "price": 40.61,
+   "entry": null,
+   "sl": null,
+   "tp": null,
+   "size": null,
    "news": {
     "score": 0,
     "heads": []
    },
    "bt": {
-    "wrTest": 0.579,
-    "t": 2.01,
+    "wrTest": 0.553,
+    "t": 1.65,
     "n": 38,
-    "sharpeTest": 4.09
+    "sharpeTest": 3.41
    },
    "stage": "osservazione",
    "proof": {
@@ -160,7 +160,7 @@
    "dir": "FLAT",
    "action": "FLAT (SL/TP colpito)",
    "since": 1797004799999,
-   "price": 431.81,
+   "price": 423.5,
    "entry": null,
    "sl": null,
    "tp": null,
@@ -170,10 +170,10 @@
     "heads": []
    },
    "bt": {
-    "wrTest": 0.667,
-    "t": 1.81,
-    "n": 18,
-    "sharpeTest": 3.8
+    "wrTest": 0.647,
+    "t": 1.65,
+    "n": 17,
+    "sharpeTest": 3.54
    },
    "stage": "osservazione",
    "proof": {
@@ -192,7 +192,7 @@
    "dir": "FLAT",
    "action": "FLAT (SL/TP colpito)",
    "since": 1796608799999,
-   "price": 76.52999877929688,
+   "price": 77.95999908447266,
    "entry": null,
    "sl": null,
    "tp": null,
@@ -205,7 +205,7 @@
     "wrTest": 0.737,
     "t": 2.99,
     "n": 19,
-    "sharpeTest": 3.88
+    "sharpeTest": 3.89
    },
    "stage": "osservazione",
    "proof": {
@@ -224,7 +224,7 @@
    "dir": "FLAT",
    "action": "FLAT (SL/TP colpito)",
    "since": 1794329999999,
-   "price": 1.0738831758499146,
+   "price": 1.0705492496490479,
    "entry": null,
    "sl": null,
    "tp": null,
@@ -235,9 +235,9 @@
    },
    "bt": {
     "wrTest": 0.52,
-    "t": 1.49,
+    "t": 1.36,
     "n": 25,
-    "sharpeTest": 2.14
+    "sharpeTest": 1.97
    },
    "stage": "osservazione",
    "proof": {
@@ -256,7 +256,7 @@
    "dir": "FLAT",
    "action": "FLAT (SL/TP colpito)",
    "since": 1797033599999,
-   "price": 1.2777756452560425,
+   "price": 1.2769924402236938,
    "entry": null,
    "sl": null,
    "tp": null,
