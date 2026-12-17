@@ -1,5 +1,5 @@
 {
- "updated": 1797431927055,
+ "updated": 1797502009764,
  "feePct": 0.05,
  "strategies": [],
  "report": [
@@ -7,7 +7,7 @@
    "sym": "BTCUSDT",
    "tf": "5m",
    "candles": 60000,
-   "atrPct": 0.132,
+   "atrPct": 0.133,
    "best": {
     "st": "rsi",
     "a": 15,
@@ -17,7 +17,7 @@
     "wr": 0.385,
     "n": 26,
     "t": 0.79,
-    "costR": 0.504
+    "costR": 0.502
    },
    "ok": false,
    "why": [
@@ -31,7 +31,7 @@
    "sym": "BTCUSDT",
    "tf": "15m",
    "candles": 60000,
-   "atrPct": 0.258,
+   "atrPct": 0.259,
    "best": {
     "st": "rsi",
     "a": 25,
@@ -79,20 +79,20 @@
    "atrPct": 0.181,
    "best": {
     "st": "rsi",
-    "a": 15,
+    "a": 25,
     "b": 75,
     "ks": 1.5,
-    "kt": 2,
-    "wr": 0.538,
-    "n": 26,
-    "t": 0.26,
-    "costR": 0.369
+    "kt": 3,
+    "wr": 0.371,
+    "n": 62,
+    "t": 0.03,
+    "costR": 0.368
    },
    "ok": false,
    "why": [
     "costi",
+    "test",
     "train",
-    "trade",
     "stab",
     "signif"
    ]
@@ -108,9 +108,9 @@
     "b": 80,
     "ks": 1.5,
     "kt": 3,
-    "wr": 0.333,
-    "n": 15,
-    "t": 0.43,
+    "wr": 0.313,
+    "n": 16,
+    "t": 0.24,
     "costR": 0.165
    },
    "ok": false,
@@ -156,7 +156,7 @@
     "wr": 0.75,
     "n": 4,
     "t": 0.92,
-    "costR": 0.559
+    "costR": 0.557
    },
    "ok": false,
    "why": [
@@ -191,7 +191,7 @@
    "sym": "SOLUSDT",
    "tf": "30m",
    "candles": 60000,
-   "atrPct": 0.782,
+   "atrPct": 0.781,
    "best": {
     "st": "rsi",
     "a": 20,
@@ -213,7 +213,7 @@
    "sym": "XRPUSDT",
    "tf": "5m",
    "candles": 60000,
-   "atrPct": 0.21,
+   "atrPct": 0.211,
    "best": {
     "st": "rsi",
     "a": 25,
@@ -222,12 +222,13 @@
     "kt": 3,
     "wr": 0.375,
     "n": 56,
-    "t": 0.05,
-    "costR": 0.317
+    "t": 0.09,
+    "costR": 0.316
    },
    "ok": false,
    "why": [
     "costi",
+    "train",
     "stab",
     "signif"
    ]
@@ -240,13 +241,13 @@
    "best": {
     "st": "rsi",
     "a": 15,
-    "b": 80,
+    "b": 70,
     "ks": 1,
     "kt": 2,
-    "wr": 0.5,
-    "n": 16,
-    "t": 0.97,
-    "costR": 0.238
+    "wr": 0.556,
+    "n": 18,
+    "t": 1.57,
+    "costR": 0.239
    },
    "ok": false,
    "why": [
@@ -265,9 +266,9 @@
     "b": 75,
     "ks": 1.5,
     "kt": 3,
-    "wr": 0.385,
-    "n": 65,
-    "t": 0.32,
+    "wr": 0.379,
+    "n": 66,
+    "t": 0.3,
     "costR": 0.107
    },
    "ok": false,
