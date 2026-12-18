@@ -1,9 +1,9 @@
 {
- "updated": 1797546888672,
+ "updated": 1797558222979,
  "riskPct": 0.5,
  "daily": {
   "max": 4,
-  "used": 2
+  "used": 0
  },
  "basket": {
   "updated": 1797501846812,
@@ -93,14 +93,14 @@
    "sym": "USDCHF=X",
    "tf": "1h",
    "strat": "Stagionalità oraria 30/60 SL1.5/TP2 ATR",
-   "dir": "LONG",
-   "action": "ATTIVO",
-   "since": 1797544799999,
-   "price": 0.8667200207710266,
-   "entry": 0.8669899702072144,
-   "sl": 0.8650525352843784,
-   "tp": 0.8695732167709956,
-   "size": 223.7,
+   "dir": "FLAT",
+   "action": "FLAT",
+   "since": 1797555599999,
+   "price": 0.8660100102424622,
+   "entry": null,
+   "sl": null,
+   "tp": null,
+   "size": null,
    "news": {
     "score": 0,
     "heads": []
@@ -113,8 +113,8 @@
    },
    "stage": "osservazione",
    "proof": {
-    "n": 2,
-    "avgR": 0.59
+    "n": 3,
+    "avgR": 0.19
    },
    "key": "USDCHF=X-1h-tod-30-60-1.5-2",
    "risk": 0.5,
@@ -125,14 +125,14 @@
    "sym": "BNBUSDT",
    "tf": "1h",
    "strat": "RSI 35/70 SL1.5/TP2 ATR",
-   "dir": "SHORT",
-   "action": "ATTIVO",
-   "since": 1797519599999,
-   "price": 443.1,
-   "entry": 442.6,
-   "sl": 448.3810214056789,
-   "tp": 434.89197145909486,
-   "size": 38.3,
+   "dir": "FLAT",
+   "action": "FLAT (SL/TP colpito)",
+   "since": 1797551999999,
+   "price": 440.4,
+   "entry": null,
+   "sl": null,
+   "tp": null,
+   "size": null,
    "news": {
     "score": 0,
     "heads": []
@@ -157,14 +157,14 @@
    "sym": "LTCUSDT",
    "tf": "1h",
    "strat": "Incrocio SMA 20/50 SL1.5/TP3 ATR",
-   "dir": "FLAT",
-   "action": "FLAT (SL/TP colpito)",
-   "since": 1797508799999,
-   "price": 41.89,
-   "entry": null,
-   "sl": null,
-   "tp": null,
-   "size": null,
+   "dir": "LONG",
+   "action": "ATTIVO",
+   "since": 1797551999999,
+   "price": 41.27,
+   "entry": 41.07,
+   "sl": 40.10806231130983,
+   "tp": 42.993875377380334,
+   "size": 21.3,
    "news": {
     "score": 0,
     "heads": []
@@ -192,7 +192,7 @@
    "dir": "FLAT",
    "action": "FLAT (SL/TP colpito)",
    "since": 1797526799999,
-   "price": 80.63999938964844,
+   "price": 80.52999877929688,
    "entry": null,
    "sl": null,
    "tp": null,
@@ -224,7 +224,7 @@
    "dir": "FLAT",
    "action": "FLAT (SL/TP colpito)",
    "since": 1794329999999,
-   "price": 1.0731916427612305,
+   "price": 1.0738831758499146,
    "entry": null,
    "sl": null,
    "tp": null,
@@ -256,7 +256,7 @@
    "dir": "FLAT",
    "action": "FLAT (SL/TP colpito)",
    "since": 1797033599999,
-   "price": 1.2789850234985352,
+   "price": 1.2799999713897705,
    "entry": null,
    "sl": null,
    "tp": null,
@@ -283,12 +283,27 @@
   }
  ],
  "paper": {
-  "n": 59,
-  "wr": 0.407,
-  "avgR": -0.07,
-  "sumPct": 4.13
+  "n": 60,
+  "wr": 0.4,
+  "avgR": -0.08,
+  "sumPct": 4
  },
  "recent": [
+  {
+   "id": "LTCUSDT-1h-1797551999999",
+   "key": "LTCUSDT-1h-sma-20-50-1.5-3",
+   "sym": "LTCUSDT",
+   "tf": "1h",
+   "dir": "LONG",
+   "entry": 41.07,
+   "sl": 40.10806231130983,
+   "tp": 42.993875377380334,
+   "slPct": 2.342,
+   "t0": 1797551999999,
+   "status": "open",
+   "news": 0,
+   "blackout": false
+  },
   {
    "id": "USDCHF=X-1h-1797544799999",
    "key": "USDCHF=X-1h-tod-30-60-1.5-2",
@@ -300,9 +315,13 @@
    "tp": 0.8695732167709956,
    "slPct": 0.223,
    "t0": 1797544799999,
-   "status": "open",
+   "status": "signal",
    "news": 0,
-   "blackout": false
+   "blackout": false,
+   "exit": 0.8660100102424622,
+   "t1": 1797558219990,
+   "pct": -0.137,
+   "r": -0.61
   },
   {
    "id": "LTCUSDT-1h-1797497999999",
@@ -550,25 +569,6 @@
    "t1": 1795752486980,
    "pct": 0.018,
    "r": 0.05
-  },
-  {
-   "id": "USDCHF=X-1h-1795636799999",
-   "key": "USDCHF=X-1h-tod-25-120-3-4.5",
-   "sym": "USDCHF=X",
-   "tf": "1h",
-   "dir": "SHORT",
-   "entry": 0.830839991569519,
-   "sl": 0.8356394613612811,
-   "tp": 0.823640786881876,
-   "slPct": 0.578,
-   "t0": 1795636799999,
-   "status": "signal",
-   "news": 0,
-   "blackout": false,
-   "exit": 0.8319500088691711,
-   "t1": 1795662831297,
-   "pct": -0.158,
-   "r": -0.27
   }
  ]
 }
