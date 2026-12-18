@@ -1,12 +1,12 @@
 {
- "updated": 1797578473363,
+ "updated": 1797587494715,
  "riskPct": 0.5,
  "daily": {
   "max": 4,
   "used": 0
  },
  "basket": {
-  "updated": 1797501846812,
+  "updated": 1797587354850,
   "entries": 0,
   "perDay": 0,
   "label": "",
@@ -16,11 +16,11 @@
     "basket": "crypto",
     "tf": "15m",
     "label": "RSI 20/80 SL2/TP3 ATR",
-    "t": -0.22,
-    "trades": 368,
+    "t": -0.42,
+    "trades": 366,
     "breadth": [
      20,
-     50
+     55
     ],
     "ok": false,
     "why": [
@@ -34,11 +34,11 @@
     "basket": "crypto",
     "tf": "30m",
     "label": "RSI 20/80 SL3/TP4.5 ATR",
-    "t": 1.32,
-    "trades": 187,
+    "t": 0.88,
+    "trades": 191,
     "breadth": [
      25,
-     65
+     55
     ],
     "ok": false,
     "why": [
@@ -52,11 +52,11 @@
     "basket": "crypto",
     "tf": "1h",
     "label": "Breakout 30 SL1.5/TP2 ATR",
-    "t": 2.97,
-    "trades": 543,
+    "t": 3.19,
+    "trades": 549,
     "breadth": [
      5,
-     75
+     80
     ],
     "ok": false,
     "why": [
@@ -69,8 +69,8 @@
     "basket": "forex",
     "tf": "1h",
     "label": "RSI nel trend 30/200 SL1.5/TP3 ATR",
-    "t": 3.11,
-    "trades": 108,
+    "t": 2.84,
+    "trades": 107,
     "breadth": [
      60,
      90
@@ -86,9 +86,41 @@
  },
  "blackout": null,
  "minPaper": 10,
- "scannedAt": "2026-12-17T09:58:21.232Z",
+ "scannedAt": "2026-12-18T09:44:12.155Z",
  "briefing": null,
  "signals": [
+  {
+   "sym": "LTCUSDT",
+   "tf": "1h",
+   "strat": "Incrocio SMA 20/50 SL1.5/TP3 ATR",
+   "dir": "LONG",
+   "action": "ATTIVO",
+   "since": 1797551999999,
+   "price": 40.4,
+   "entry": 41.07,
+   "sl": 40.10806231130983,
+   "tp": 42.993875377380334,
+   "size": 21.3,
+   "news": {
+    "score": 0,
+    "heads": []
+   },
+   "bt": {
+    "wrTest": 0.538,
+    "t": 1.47,
+    "n": 39,
+    "sharpeTest": 3.06
+   },
+   "stage": "osservazione",
+   "proof": {
+    "n": 1,
+    "avgR": -1.08
+   },
+   "key": "LTCUSDT-1h-sma-20-50-1.5-3",
+   "risk": 0.5,
+   "strength": 0,
+   "conf": null
+  },
   {
    "sym": "USDCHF=X",
    "tf": "1h",
@@ -96,7 +128,7 @@
    "dir": "FLAT",
    "action": "FLAT",
    "since": 1797551999999,
-   "price": 0.8660100102424622,
+   "price": 0.8670399785041809,
    "entry": null,
    "sl": null,
    "tp": null,
@@ -106,10 +138,10 @@
     "heads": []
    },
    "bt": {
-    "wrTest": 0.657,
-    "t": 5.21,
-    "n": 414,
-    "sharpeTest": 6.33
+    "wrTest": 0.654,
+    "t": 5.17,
+    "n": 413,
+    "sharpeTest": 6.3
    },
    "stage": "osservazione",
    "proof": {
@@ -128,7 +160,7 @@
    "dir": "FLAT",
    "action": "FLAT (SL/TP colpito)",
    "since": 1797551999999,
-   "price": 432.7,
+   "price": 432.5,
    "entry": null,
    "sl": null,
    "tp": null,
@@ -138,10 +170,10 @@
     "heads": []
    },
    "bt": {
-    "wrTest": 0.647,
-    "t": 1.59,
-    "n": 17,
-    "sharpeTest": 3.41
+    "wrTest": 0.688,
+    "t": 1.91,
+    "n": 16,
+    "sharpeTest": 3.8
    },
    "stage": "osservazione",
    "proof": {
@@ -154,45 +186,13 @@
    "conf": null
   },
   {
-   "sym": "LTCUSDT",
-   "tf": "1h",
-   "strat": "Incrocio SMA 20/50 SL1.5/TP3 ATR",
-   "dir": "LONG",
-   "action": "ATTIVO",
-   "since": 1797551999999,
-   "price": 40.67,
-   "entry": 41.07,
-   "sl": 40.10806231130983,
-   "tp": 42.993875377380334,
-   "size": 21.3,
-   "news": {
-    "score": 0,
-    "heads": []
-   },
-   "bt": {
-    "wrTest": 0.538,
-    "t": 1.63,
-    "n": 39,
-    "sharpeTest": 3.37
-   },
-   "stage": "osservazione",
-   "proof": {
-    "n": 1,
-    "avgR": -1.08
-   },
-   "key": "LTCUSDT-1h-sma-20-50-1.5-3",
-   "risk": 0.5,
-   "strength": 0,
-   "conf": null
-  },
-  {
    "sym": "CL=F",
    "tf": "1h",
    "strat": "Breakout 80 SL3/TP4.5 ATR",
    "dir": "FLAT",
    "action": "FLAT (SL/TP colpito)",
    "since": 1797526799999,
-   "price": 80.69000244140625,
+   "price": 80.02999877929688,
    "entry": null,
    "sl": null,
    "tp": null,
@@ -203,9 +203,9 @@
    },
    "bt": {
     "wrTest": 0.75,
-    "t": 2.99,
+    "t": 3.12,
     "n": 20,
-    "sharpeTest": 3.9
+    "sharpeTest": 4.04
    },
    "stage": "osservazione",
    "proof": {
@@ -224,7 +224,7 @@
    "dir": "FLAT",
    "action": "FLAT (SL/TP colpito)",
    "since": 1794329999999,
-   "price": 1.0730764865875244,
+   "price": 1.0725010633468628,
    "entry": null,
    "sl": null,
    "tp": null,
@@ -235,9 +235,9 @@
    },
    "bt": {
     "wrTest": 0.52,
-    "t": 1.49,
+    "t": 1.5,
     "n": 25,
-    "sharpeTest": 2.19
+    "sharpeTest": 2.17
    },
    "stage": "osservazione",
    "proof": {
@@ -256,7 +256,7 @@
    "dir": "FLAT",
    "action": "FLAT (SL/TP colpito)",
    "since": 1797033599999,
-   "price": 1.280442476272583,
+   "price": 1.2785598039627075,
    "entry": null,
    "sl": null,
    "tp": null,
