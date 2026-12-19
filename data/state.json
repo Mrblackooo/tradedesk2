@@ -1,12 +1,12 @@
 {
- "updated": 1797663786672,
+ "updated": 1797672513057,
  "riskPct": 0.5,
  "daily": {
   "max": 4,
   "used": 0
  },
  "basket": {
-  "updated": 1797587354850,
+  "updated": 1797672346732,
   "entries": 0,
   "perDay": 0,
   "label": "",
@@ -16,10 +16,10 @@
     "basket": "crypto",
     "tf": "15m",
     "label": "RSI 20/80 SL2/TP3 ATR",
-    "t": -0.42,
-    "trades": 366,
+    "t": -0.37,
+    "trades": 363,
     "breadth": [
-     20,
+     35,
      55
     ],
     "ok": false,
@@ -33,12 +33,12 @@
    {
     "basket": "crypto",
     "tf": "30m",
-    "label": "RSI 20/80 SL3/TP4.5 ATR",
-    "t": 0.88,
-    "trades": 191,
+    "label": "Incrocio SMA 20/200 SL2/TP4 ATR",
+    "t": 0.78,
+    "trades": 1077,
     "breadth": [
-     25,
-     55
+     5,
+     45
     ],
     "ok": false,
     "why": [
@@ -52,10 +52,10 @@
     "basket": "crypto",
     "tf": "1h",
     "label": "Breakout 30 SL1.5/TP2 ATR",
-    "t": 3.19,
-    "trades": 549,
+    "t": 3.15,
+    "trades": 547,
     "breadth": [
-     5,
+     10,
      80
     ],
     "ok": false,
@@ -69,8 +69,8 @@
     "basket": "forex",
     "tf": "1h",
     "label": "RSI nel trend 30/200 SL1.5/TP3 ATR",
-    "t": 2.84,
-    "trades": 107,
+    "t": 3.01,
+    "trades": 109,
     "breadth": [
      60,
      90
@@ -86,41 +86,9 @@
  },
  "blackout": null,
  "minPaper": 10,
- "scannedAt": "2026-12-18T09:44:12.155Z",
+ "scannedAt": "2026-12-19T09:19:51.985Z",
  "briefing": null,
  "signals": [
-  {
-   "sym": "LTCUSDT",
-   "tf": "1h",
-   "strat": "Incrocio SMA 20/50 SL1.5/TP3 ATR",
-   "dir": "FLAT",
-   "action": "FLAT (SL/TP colpito)",
-   "since": 1797659999999,
-   "price": 43.36,
-   "entry": null,
-   "sl": null,
-   "tp": null,
-   "size": null,
-   "news": {
-    "score": 0,
-    "heads": []
-   },
-   "bt": {
-    "wrTest": 0.538,
-    "t": 1.47,
-    "n": 39,
-    "sharpeTest": 3.06
-   },
-   "stage": "osservazione",
-   "proof": {
-    "n": 2,
-    "avgR": 0.42
-   },
-   "key": "LTCUSDT-1h-sma-20-50-1.5-3",
-   "risk": 0.5,
-   "strength": 0,
-   "conf": null
-  },
   {
    "sym": "USDCHF=X",
    "tf": "1h",
@@ -138,10 +106,10 @@
     "heads": []
    },
    "bt": {
-    "wrTest": 0.654,
-    "t": 5.17,
-    "n": 413,
-    "sharpeTest": 6.3
+    "wrTest": 0.653,
+    "t": 5.08,
+    "n": 415,
+    "sharpeTest": 6.18
    },
    "stage": "osservazione",
    "proof": {
@@ -154,13 +122,45 @@
    "conf": null
   },
   {
+   "sym": "LTCUSDT",
+   "tf": "1h",
+   "strat": "Incrocio SMA 20/50 SL1.5/TP3 ATR",
+   "dir": "FLAT",
+   "action": "FLAT (SL/TP colpito)",
+   "since": 1797659999999,
+   "price": 43.42,
+   "entry": null,
+   "sl": null,
+   "tp": null,
+   "size": null,
+   "news": {
+    "score": 0,
+    "heads": []
+   },
+   "bt": {
+    "wrTest": 0.564,
+    "t": 1.88,
+    "n": 39,
+    "sharpeTest": 3.98
+   },
+   "stage": "osservazione",
+   "proof": {
+    "n": 2,
+    "avgR": 0.42
+   },
+   "key": "LTCUSDT-1h-sma-20-50-1.5-3",
+   "risk": 0.5,
+   "strength": 0,
+   "conf": null
+  },
+  {
    "sym": "BNBUSDT",
    "tf": "1h",
    "strat": "RSI 35/70 SL1.5/TP2 ATR",
    "dir": "FLAT",
    "action": "FLAT (SL/TP colpito)",
    "since": 1797551999999,
-   "price": 454.6,
+   "price": 455.6,
    "entry": null,
    "sl": null,
    "tp": null,
@@ -205,7 +205,7 @@
     "wrTest": 0.75,
     "t": 3.12,
     "n": 20,
-    "sharpeTest": 4.04
+    "sharpeTest": 4.03
    },
    "stage": "osservazione",
    "proof": {
@@ -213,38 +213,6 @@
     "avgR": 1.47
    },
    "key": "CL=F-1h-brk-80-0-3-4.5",
-   "risk": 0.5,
-   "strength": 0,
-   "conf": null
-  },
-  {
-   "sym": "EURUSD=X",
-   "tf": "1h",
-   "strat": "RSI 35/75 SL2/TP4 ATR",
-   "dir": "FLAT",
-   "action": "FLAT (SL/TP colpito)",
-   "since": 1794329999999,
-   "price": 1.067121982574463,
-   "entry": null,
-   "sl": null,
-   "tp": null,
-   "size": null,
-   "news": {
-    "score": 0,
-    "heads": []
-   },
-   "bt": {
-    "wrTest": 0.52,
-    "t": 1.5,
-    "n": 25,
-    "sharpeTest": 2.17
-   },
-   "stage": "osservazione",
-   "proof": {
-    "n": 1,
-    "avgR": -1.1
-   },
-   "key": "EURUSD=X-1h-rsi-35-75-2-4",
    "risk": 0.5,
    "strength": 0,
    "conf": null
@@ -277,6 +245,38 @@
     "avgR": 1.96
    },
    "key": "GBPUSD=X-1d-sma-15-30-1-2",
+   "risk": 0.5,
+   "strength": 0,
+   "conf": null
+  },
+  {
+   "sym": "EURUSD=X",
+   "tf": "1h",
+   "strat": "RSI 35/75 SL2/TP4 ATR",
+   "dir": "FLAT",
+   "action": "FLAT (SL/TP colpito)",
+   "since": 1794329999999,
+   "price": 1.067121982574463,
+   "entry": null,
+   "sl": null,
+   "tp": null,
+   "size": null,
+   "news": {
+    "score": 0,
+    "heads": []
+   },
+   "bt": {
+    "wrTest": 0.542,
+    "t": 1.65,
+    "n": 24,
+    "sharpeTest": 2.39
+   },
+   "stage": "osservazione",
+   "proof": {
+    "n": 1,
+    "avgR": -1.1
+   },
+   "key": "EURUSD=X-1h-rsi-35-75-2-4",
    "risk": 0.5,
    "strength": 0,
    "conf": null

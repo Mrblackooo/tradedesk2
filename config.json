@@ -27,25 +27,6 @@
  },
  "watch": [
   {
-   "sym": "LTCUSDT",
-   "tf": "1h",
-   "st": "sma",
-   "a": 20,
-   "b": 50,
-   "ks": 1.5,
-   "kt": 3,
-   "lo": false,
-   "active": true,
-   "adopted": "2026-12-11T19:43:21.198Z",
-   "bt": {
-    "wrTest": 0.538,
-    "t": 1.47,
-    "n": 39,
-    "sharpeTest": 3.06
-   },
-   "tested": "2026-12-18T09:44:12.153Z"
-  },
-  {
    "sym": "USDCHF=X",
    "tf": "1h",
    "st": "tod",
@@ -57,12 +38,31 @@
    "active": true,
    "adopted": "2026-12-08T14:33:50.874Z",
    "bt": {
-    "wrTest": 0.654,
-    "t": 5.17,
-    "n": 413,
-    "sharpeTest": 6.3
+    "wrTest": 0.653,
+    "t": 5.08,
+    "n": 415,
+    "sharpeTest": 6.18
    },
-   "tested": "2026-12-18T09:44:12.155Z"
+   "tested": "2026-12-19T09:19:51.983Z"
+  },
+  {
+   "sym": "LTCUSDT",
+   "tf": "1h",
+   "st": "sma",
+   "a": 20,
+   "b": 50,
+   "ks": 1.5,
+   "kt": 3,
+   "lo": false,
+   "active": true,
+   "adopted": "2026-12-11T19:43:21.198Z",
+   "bt": {
+    "wrTest": 0.564,
+    "t": 1.88,
+    "n": 39,
+    "sharpeTest": 3.98
+   },
+   "tested": "2026-12-19T09:19:51.985Z"
   },
   {
    "sym": "BNBUSDT",
@@ -81,7 +81,7 @@
     "n": 16,
     "sharpeTest": 3.8
    },
-   "tested": "2026-12-18T09:44:12.155Z"
+   "tested": "2026-12-19T09:19:51.985Z"
   },
   {
    "sym": "CL=F",
@@ -98,28 +98,9 @@
     "wrTest": 0.75,
     "t": 3.12,
     "n": 20,
-    "sharpeTest": 4.04
+    "sharpeTest": 4.03
    },
-   "tested": "2026-12-18T09:44:12.155Z"
-  },
-  {
-   "sym": "EURUSD=X",
-   "tf": "1h",
-   "st": "rsi",
-   "a": 35,
-   "b": 75,
-   "ks": 2,
-   "kt": 4,
-   "lo": false,
-   "active": true,
-   "adopted": "2026-11-03T10:58:04.367Z",
-   "bt": {
-    "wrTest": 0.52,
-    "t": 1.5,
-    "n": 25,
-    "sharpeTest": 2.17
-   },
-   "tested": "2026-12-18T09:44:12.155Z"
+   "tested": "2026-12-19T09:19:51.985Z"
   },
   {
    "sym": "GBPUSD=X",
@@ -138,12 +119,31 @@
     "n": 23,
     "sharpeTest": 1.24
    },
-   "tested": "2026-12-18T09:44:12.155Z"
+   "tested": "2026-12-19T09:19:51.985Z"
+  },
+  {
+   "sym": "EURUSD=X",
+   "tf": "1h",
+   "st": "rsi",
+   "a": 35,
+   "b": 75,
+   "ks": 2,
+   "kt": 4,
+   "lo": false,
+   "active": true,
+   "adopted": "2026-11-03T10:58:04.367Z",
+   "bt": {
+    "wrTest": 0.542,
+    "t": 1.65,
+    "n": 24,
+    "sharpeTest": 2.39
+   },
+   "tested": "2026-12-19T09:19:51.985Z"
   }
  ],
- "scannedAt": "2026-12-18T09:44:12.155Z",
+ "scannedAt": "2026-12-19T09:19:51.985Z",
  "basket": {
-  "updated": 1797587354850,
+  "updated": 1797672346732,
   "entries": 0,
   "perDay": 0,
   "label": "",
@@ -153,10 +153,10 @@
     "basket": "crypto",
     "tf": "15m",
     "label": "RSI 20/80 SL2/TP3 ATR",
-    "t": -0.42,
-    "trades": 366,
+    "t": -0.37,
+    "trades": 363,
     "breadth": [
-     20,
+     35,
      55
     ],
     "ok": false,
@@ -170,12 +170,12 @@
    {
     "basket": "crypto",
     "tf": "30m",
-    "label": "RSI 20/80 SL3/TP4.5 ATR",
-    "t": 0.88,
-    "trades": 191,
+    "label": "Incrocio SMA 20/200 SL2/TP4 ATR",
+    "t": 0.78,
+    "trades": 1077,
     "breadth": [
-     25,
-     55
+     5,
+     45
     ],
     "ok": false,
     "why": [
@@ -189,10 +189,10 @@
     "basket": "crypto",
     "tf": "1h",
     "label": "Breakout 30 SL1.5/TP2 ATR",
-    "t": 3.19,
-    "trades": 549,
+    "t": 3.15,
+    "trades": 547,
     "breadth": [
-     5,
+     10,
      80
     ],
     "ok": false,
@@ -206,8 +206,8 @@
     "basket": "forex",
     "tf": "1h",
     "label": "RSI nel trend 30/200 SL1.5/TP3 ATR",
-    "t": 2.84,
-    "trades": 107,
+    "t": 3.01,
+    "trades": 109,
     "breadth": [
      60,
      90
