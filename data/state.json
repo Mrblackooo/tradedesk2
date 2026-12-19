@@ -1,5 +1,5 @@
 {
- "updated": 1797644670262,
+ "updated": 1797663786672,
  "riskPct": 0.5,
  "daily": {
   "max": 4,
@@ -93,14 +93,14 @@
    "sym": "LTCUSDT",
    "tf": "1h",
    "strat": "Incrocio SMA 20/50 SL1.5/TP3 ATR",
-   "dir": "LONG",
-   "action": "ATTIVO",
-   "since": 1797551999999,
-   "price": 42.59,
-   "entry": 41.07,
-   "sl": 40.10806231130983,
-   "tp": 42.993875377380334,
-   "size": 21.3,
+   "dir": "FLAT",
+   "action": "FLAT (SL/TP colpito)",
+   "since": 1797659999999,
+   "price": 43.36,
+   "entry": null,
+   "sl": null,
+   "tp": null,
+   "size": null,
    "news": {
     "score": 0,
     "heads": []
@@ -113,8 +113,8 @@
    },
    "stage": "osservazione",
    "proof": {
-    "n": 1,
-    "avgR": -1.08
+    "n": 2,
+    "avgR": 0.42
    },
    "key": "LTCUSDT-1h-sma-20-50-1.5-3",
    "risk": 0.5,
@@ -130,8 +130,8 @@
    "since": 1797631199999,
    "price": 0.8692799806594849,
    "entry": 0.8692799806594849,
-   "sl": 0.8675379218607459,
-   "tp": 0.8716027257244703,
+   "sl": 0.867537929345522,
+   "tp": 0.8716027157447687,
    "size": 249.5,
    "news": {
     "score": 0,
@@ -160,7 +160,7 @@
    "dir": "FLAT",
    "action": "FLAT (SL/TP colpito)",
    "since": 1797551999999,
-   "price": 453.8,
+   "price": 454.6,
    "entry": null,
    "sl": null,
    "tp": null,
@@ -192,7 +192,7 @@
    "dir": "FLAT",
    "action": "FLAT (SL/TP colpito)",
    "since": 1797526799999,
-   "price": 81.05000305175781,
+   "price": 80.69000244140625,
    "entry": null,
    "sl": null,
    "tp": null,
@@ -256,7 +256,7 @@
    "dir": "FLAT",
    "action": "FLAT (SL/TP colpito)",
    "since": 1797033599999,
-   "price": 1.2792304754257202,
+   "price": 1.2772045135498047,
    "entry": null,
    "sl": null,
    "tp": null,
@@ -283,10 +283,10 @@
   }
  ],
  "paper": {
-  "n": 60,
-  "wr": 0.4,
-  "avgR": -0.08,
-  "sumPct": 4
+  "n": 61,
+  "wr": 0.41,
+  "avgR": -0.04,
+  "sumPct": 8.52
  },
  "recent": [
   {
@@ -315,9 +315,13 @@
    "tp": 42.993875377380334,
    "slPct": 2.342,
    "t0": 1797551999999,
-   "status": "open",
+   "status": "tp",
    "news": 0,
-   "blackout": false
+   "blackout": false,
+   "exit": 42.993875377380334,
+   "t1": 1797656400000,
+   "pct": 4.524,
+   "r": 1.93
   },
   {
    "id": "USDCHF=X-1h-1797544799999",
