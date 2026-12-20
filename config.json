@@ -43,26 +43,7 @@
     "n": 415,
     "sharpeTest": 6.18
    },
-   "tested": "2026-12-19T09:19:51.983Z"
-  },
-  {
-   "sym": "LTCUSDT",
-   "tf": "1h",
-   "st": "sma",
-   "a": 20,
-   "b": 50,
-   "ks": 1.5,
-   "kt": 3,
-   "lo": false,
-   "active": true,
-   "adopted": "2026-12-11T19:43:21.198Z",
-   "bt": {
-    "wrTest": 0.564,
-    "t": 1.88,
-    "n": 39,
-    "sharpeTest": 3.98
-   },
-   "tested": "2026-12-19T09:19:51.985Z"
+   "tested": "2026-12-20T09:29:27.756Z"
   },
   {
    "sym": "BNBUSDT",
@@ -77,11 +58,30 @@
    "adopted": "2026-11-16T11:31:22.670Z",
    "bt": {
     "wrTest": 0.688,
-    "t": 1.91,
+    "t": 1.86,
     "n": 16,
-    "sharpeTest": 3.8
+    "sharpeTest": 3.75
    },
-   "tested": "2026-12-19T09:19:51.985Z"
+   "tested": "2026-12-20T09:29:27.757Z"
+  },
+  {
+   "sym": "LTCUSDT",
+   "tf": "1h",
+   "st": "sma",
+   "a": 20,
+   "b": 50,
+   "ks": 1.5,
+   "kt": 3,
+   "lo": false,
+   "active": true,
+   "adopted": "2026-12-11T19:43:21.198Z",
+   "bt": {
+    "wrTest": 0.579,
+    "t": 1.94,
+    "n": 38,
+    "sharpeTest": 4.19
+   },
+   "tested": "2026-12-20T09:29:27.758Z"
   },
   {
    "sym": "CL=F",
@@ -100,7 +100,7 @@
     "n": 20,
     "sharpeTest": 4.03
    },
-   "tested": "2026-12-19T09:19:51.985Z"
+   "tested": "2026-12-20T09:29:27.758Z"
   },
   {
    "sym": "GBPUSD=X",
@@ -119,7 +119,7 @@
     "n": 23,
     "sharpeTest": 1.24
    },
-   "tested": "2026-12-19T09:19:51.985Z"
+   "tested": "2026-12-20T09:29:27.758Z"
   },
   {
    "sym": "EURUSD=X",
@@ -138,12 +138,12 @@
     "n": 24,
     "sharpeTest": 2.39
    },
-   "tested": "2026-12-19T09:19:51.985Z"
+   "tested": "2026-12-20T09:29:27.758Z"
   }
  ],
- "scannedAt": "2026-12-19T09:19:51.985Z",
+ "scannedAt": "2026-12-20T09:29:27.758Z",
  "basket": {
-  "updated": 1797672346732,
+  "updated": 1797759390313,
   "entries": 0,
   "perDay": 0,
   "label": "",
@@ -153,10 +153,10 @@
     "basket": "crypto",
     "tf": "15m",
     "label": "RSI 20/80 SL2/TP3 ATR",
-    "t": -0.37,
-    "trades": 363,
+    "t": -0.41,
+    "trades": 359,
     "breadth": [
-     35,
+     20,
      55
     ],
     "ok": false,
@@ -171,8 +171,8 @@
     "basket": "crypto",
     "tf": "30m",
     "label": "Incrocio SMA 20/200 SL2/TP4 ATR",
-    "t": 0.78,
-    "trades": 1077,
+    "t": 0.74,
+    "trades": 1066,
     "breadth": [
      5,
      45
@@ -189,8 +189,8 @@
     "basket": "crypto",
     "tf": "1h",
     "label": "Breakout 30 SL1.5/TP2 ATR",
-    "t": 3.15,
-    "trades": 547,
+    "t": 3.11,
+    "trades": 537,
     "breadth": [
      10,
      80
