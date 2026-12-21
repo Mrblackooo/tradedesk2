@@ -1,5 +1,5 @@
 {
- "updated": 1797804962877,
+ "updated": 1797816085833,
  "riskPct": 0.5,
  "daily": {
   "max": 4,
@@ -93,14 +93,14 @@
    "sym": "USDCHF=X",
    "tf": "1h",
    "strat": "Stagionalità oraria 30/60 SL1.5/TP2 ATR",
-   "dir": "LONG",
-   "action": "MERCATO CHIUSO",
-   "since": 1797631199999,
-   "price": 0.8692799806594849,
-   "entry": 0.8692799806594849,
-   "sl": 0.8675379218607459,
-   "tp": 0.8716027257244703,
-   "size": 249.5,
+   "dir": "FLAT",
+   "action": "FLAT",
+   "since": 1797814799999,
+   "price": 0.8669899702072144,
+   "entry": null,
+   "sl": null,
+   "tp": null,
+   "size": null,
    "news": {
     "score": 0,
     "heads": []
@@ -113,8 +113,8 @@
    },
    "stage": "osservazione",
    "proof": {
-    "n": 3,
-    "avgR": 0.19
+    "n": 4,
+    "avgR": -0.14
    },
    "key": "USDCHF=X-1h-tod-30-60-1.5-2",
    "risk": 0.5,
@@ -128,7 +128,7 @@
    "dir": "FLAT",
    "action": "FLAT (SL/TP colpito)",
    "since": 1797551999999,
-   "price": 451.2,
+   "price": 447.1,
    "entry": null,
    "sl": null,
    "tp": null,
@@ -160,7 +160,7 @@
    "dir": "FLAT",
    "action": "FLAT (SL/TP colpito)",
    "since": 1797659999999,
-   "price": 43.56,
+   "price": 43.01,
    "entry": null,
    "sl": null,
    "tp": null,
@@ -192,7 +192,7 @@
    "dir": "FLAT",
    "action": "FLAT (SL/TP colpito)",
    "since": 1797526799999,
-   "price": 80.69000244140625,
+   "price": 81.05000305175781,
    "entry": null,
    "sl": null,
    "tp": null,
@@ -224,7 +224,7 @@
    "dir": "FLAT",
    "action": "FLAT (SL/TP colpito)",
    "since": 1797033599999,
-   "price": 1.2769272327423096,
+   "price": 1.2787233591079712,
    "entry": null,
    "sl": null,
    "tp": null,
@@ -256,7 +256,7 @@
    "dir": "FLAT",
    "action": "FLAT (SL/TP colpito)",
    "since": 1794329999999,
-   "price": 1.067121982574463,
+   "price": 1.0689470767974854,
    "entry": null,
    "sl": null,
    "tp": null,
@@ -283,10 +283,10 @@
   }
  ],
  "paper": {
-  "n": 61,
-  "wr": 0.41,
-  "avgR": -0.04,
-  "sumPct": 8.52
+  "n": 62,
+  "wr": 0.403,
+  "avgR": -0.06,
+  "sumPct": 8.3
  },
  "recent": [
   {
@@ -300,9 +300,13 @@
    "tp": 0.8716027157447687,
    "slPct": 0.2,
    "t0": 1797631199999,
-   "status": "open",
+   "status": "sl",
    "news": 0,
-   "blackout": false
+   "blackout": false,
+   "exit": 0.867537929345522,
+   "t1": 1797811200000,
+   "pct": -0.224,
+   "r": -1.12
   },
   {
    "id": "LTCUSDT-1h-1797551999999",
