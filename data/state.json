@@ -1,9 +1,9 @@
 {
- "updated": 1797896386764,
+ "updated": 1797913395803,
  "riskPct": 0.5,
  "daily": {
   "max": 4,
-  "used": 2
+  "used": 0
  },
  "basket": {
   "updated": 1797850179320,
@@ -93,14 +93,14 @@
    "sym": "USDCHF=X",
    "tf": "1h",
    "strat": "Stagionalità oraria 30/60 SL1.5/TP2 ATR",
-   "dir": "LONG",
-   "action": "ATTIVO",
-   "since": 1797890399999,
-   "price": 0.8657199740409851,
-   "entry": 0.8657799959182739,
-   "sl": 0.8642057136296504,
-   "tp": 0.8678790389697719,
-   "size": 275,
+   "dir": "FLAT",
+   "action": "FLAT",
+   "since": 1797897599999,
+   "price": 0.8661800026893616,
+   "entry": null,
+   "sl": null,
+   "tp": null,
+   "size": null,
    "news": {
     "score": 0,
     "heads": []
@@ -113,8 +113,8 @@
    },
    "stage": "osservazione",
    "proof": {
-    "n": 4,
-    "avgR": -0.14
+    "n": 5,
+    "avgR": -0.08
    },
    "key": "USDCHF=X-1h-tod-30-60-1.5-2",
    "risk": 0.5,
@@ -125,14 +125,14 @@
    "sym": "BNBUSDT",
    "tf": "1h",
    "strat": "RSI 35/70 SL1.5/TP2 ATR",
-   "dir": "LONG",
-   "action": "ATTIVO",
-   "since": 1797857999999,
-   "price": 440.7,
-   "entry": 439,
-   "sl": 433.97527456017417,
-   "tp": 445.6996339197678,
-   "size": 43.7,
+   "dir": "FLAT",
+   "action": "FLAT (SL/TP colpito)",
+   "since": 1797908399999,
+   "price": 446,
+   "entry": null,
+   "sl": null,
+   "tp": null,
+   "size": null,
    "news": {
     "score": 0,
     "heads": []
@@ -160,7 +160,7 @@
    "dir": "FLAT",
    "action": "FLAT (SL/TP colpito)",
    "since": 1797526799999,
-   "price": 81.7699966430664,
+   "price": 81.3499984741211,
    "entry": null,
    "sl": null,
    "tp": null,
@@ -192,7 +192,7 @@
    "dir": "SHORT",
    "action": "ATTIVO",
    "since": 1797847199999,
-   "price": 41.66,
+   "price": 42.01,
    "entry": 41.68,
    "sl": 42.3962878476675,
    "tp": 40.247424304664996,
@@ -224,7 +224,7 @@
    "dir": "FLAT",
    "action": "FLAT (SL/TP colpito)",
    "since": 1797033599999,
-   "price": 1.2778083086013794,
+   "price": 1.2761938571929932,
    "entry": null,
    "sl": null,
    "tp": null,
@@ -256,7 +256,7 @@
    "dir": "FLAT",
    "action": "FLAT (SL/TP colpito)",
    "since": 1794329999999,
-   "price": 1.0706638097763062,
+   "price": 1.0690613985061646,
    "entry": null,
    "sl": null,
    "tp": null,
@@ -283,10 +283,10 @@
   }
  ],
  "paper": {
-  "n": 62,
-  "wr": 0.403,
+  "n": 63,
+  "wr": 0.413,
   "avgR": -0.06,
-  "sumPct": 8.3
+  "sumPct": 8.32
  },
  "recent": [
   {
@@ -300,9 +300,13 @@
    "tp": 0.8678790389697719,
    "slPct": 0.182,
    "t0": 1797890399999,
-   "status": "open",
+   "status": "signal",
    "news": 0,
-   "blackout": false
+   "blackout": false,
+   "exit": 0.8661800026893616,
+   "t1": 1797913394426,
+   "pct": 0.022,
+   "r": 0.12
   },
   {
    "id": "LTCUSDT-1h-1797847199999",
