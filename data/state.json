@@ -1,12 +1,12 @@
 {
- "updated": 1797913395803,
+ "updated": 1797935515847,
  "riskPct": 0.5,
  "daily": {
   "max": 4,
   "used": 0
  },
  "basket": {
-  "updated": 1797850179320,
+  "updated": 1797935337868,
   "entries": 0,
   "perDay": 0,
   "label": "",
@@ -16,8 +16,8 @@
     "basket": "crypto",
     "tf": "15m",
     "label": "Breakout 100 SL3/TP4.5 ATR",
-    "t": -0.4,
-    "trades": 1209,
+    "t": -0.24,
+    "trades": 1203,
     "breadth": [
      5,
      25
@@ -34,11 +34,11 @@
     "basket": "crypto",
     "tf": "30m",
     "label": "Incrocio SMA 20/200 SL2/TP4 ATR",
-    "t": 0.98,
+    "t": 1.13,
     "trades": 1065,
     "breadth": [
      5,
-     50
+     55
     ],
     "ok": false,
     "why": [
@@ -52,10 +52,10 @@
     "basket": "crypto",
     "tf": "1h",
     "label": "Breakout 30 SL1.5/TP2 ATR",
-    "t": 3.03,
-    "trades": 543,
+    "t": 3.07,
+    "trades": 542,
     "breadth": [
-     5,
+     10,
      75
     ],
     "ok": false,
@@ -68,17 +68,17 @@
    {
     "basket": "forex",
     "tf": "1h",
-    "label": "RSI nel trend 30/200 SL1.5/TP3 ATR",
-    "t": 3.01,
-    "trades": 109,
+    "label": "RSI nel trend 35/200 SL3/TP4.5 ATR",
+    "t": 2.63,
+    "trades": 365,
     "breadth": [
-     60,
-     90
+     40,
+     80
     ],
     "ok": false,
     "why": [
      "non significativa nel periodo di scelta",
-     "pochi trade nel test"
+     "funziona solo su pochi asset"
     ],
     "perDay": null
    }
@@ -86,9 +86,41 @@
  },
  "blackout": null,
  "minPaper": 10,
- "scannedAt": "2026-12-21T10:43:53.400Z",
+ "scannedAt": "2026-12-22T10:22:33.735Z",
  "briefing": null,
  "signals": [
+  {
+   "sym": "LTCUSDT",
+   "tf": "1h",
+   "strat": "Incrocio SMA 20/50 SL1.5/TP3 ATR",
+   "dir": "SHORT",
+   "action": "ATTIVO",
+   "since": 1797847199999,
+   "price": 41.81,
+   "entry": 41.68,
+   "sl": 42.3962878476675,
+   "tp": 40.247424304664996,
+   "size": 29.1,
+   "news": {
+    "score": 0,
+    "heads": []
+   },
+   "bt": {
+    "wrTest": 0.553,
+    "t": 1.72,
+    "n": 38,
+    "sharpeTest": 3.62
+   },
+   "stage": "osservazione",
+   "proof": {
+    "n": 2,
+    "avgR": 0.42
+   },
+   "key": "LTCUSDT-1h-sma-20-50-1.5-3",
+   "risk": 0.5,
+   "strength": 0,
+   "conf": null
+  },
   {
    "sym": "USDCHF=X",
    "tf": "1h",
@@ -96,7 +128,7 @@
    "dir": "FLAT",
    "action": "FLAT",
    "since": 1797897599999,
-   "price": 0.8661800026893616,
+   "price": 0.8648499846458435,
    "entry": null,
    "sl": null,
    "tp": null,
@@ -106,10 +138,10 @@
     "heads": []
    },
    "bt": {
-    "wrTest": 0.655,
-    "t": 5.11,
+    "wrTest": 0.657,
+    "t": 5.16,
     "n": 414,
-    "sharpeTest": 6.21
+    "sharpeTest": 6.27
    },
    "stage": "osservazione",
    "proof": {
@@ -128,7 +160,7 @@
    "dir": "FLAT",
    "action": "FLAT (SL/TP colpito)",
    "since": 1797908399999,
-   "price": 446,
+   "price": 444,
    "entry": null,
    "sl": null,
    "tp": null,
@@ -138,10 +170,10 @@
     "heads": []
    },
    "bt": {
-    "wrTest": 0.733,
-    "t": 2.16,
-    "n": 15,
-    "sharpeTest": 4.15
+    "wrTest": 0.75,
+    "t": 2.42,
+    "n": 16,
+    "sharpeTest": 4.56
    },
    "stage": "osservazione",
    "proof": {
@@ -160,7 +192,7 @@
    "dir": "FLAT",
    "action": "FLAT (SL/TP colpito)",
    "since": 1797526799999,
-   "price": 81.3499984741211,
+   "price": 82.7300033569336,
    "entry": null,
    "sl": null,
    "tp": null,
@@ -171,9 +203,9 @@
    },
    "bt": {
     "wrTest": 0.75,
-    "t": 3.34,
+    "t": 2.92,
     "n": 20,
-    "sharpeTest": 3.8
+    "sharpeTest": 4.32
    },
    "stage": "osservazione",
    "proof": {
@@ -186,45 +218,13 @@
    "conf": null
   },
   {
-   "sym": "LTCUSDT",
-   "tf": "1h",
-   "strat": "Incrocio SMA 20/50 SL1.5/TP3 ATR",
-   "dir": "SHORT",
-   "action": "ATTIVO",
-   "since": 1797847199999,
-   "price": 42.01,
-   "entry": 41.68,
-   "sl": 42.3962878476675,
-   "tp": 40.247424304664996,
-   "size": 29.1,
-   "news": {
-    "score": 0,
-    "heads": []
-   },
-   "bt": {
-    "wrTest": 0.579,
-    "t": 1.77,
-    "n": 38,
-    "sharpeTest": 3.77
-   },
-   "stage": "osservazione",
-   "proof": {
-    "n": 2,
-    "avgR": 0.42
-   },
-   "key": "LTCUSDT-1h-sma-20-50-1.5-3",
-   "risk": 0.5,
-   "strength": 0,
-   "conf": null
-  },
-  {
    "sym": "GBPUSD=X",
    "tf": "1d",
    "strat": "Incrocio SMA 15/30 SL1/TP2 ATR",
    "dir": "FLAT",
    "action": "FLAT (SL/TP colpito)",
    "since": 1797033599999,
-   "price": 1.2761938571929932,
+   "price": 1.2780369520187378,
    "entry": null,
    "sl": null,
    "tp": null,
@@ -256,7 +256,7 @@
    "dir": "FLAT",
    "action": "FLAT (SL/TP colpito)",
    "since": 1794329999999,
-   "price": 1.0690613985061646,
+   "price": 1.0704345703125,
    "entry": null,
    "sl": null,
    "tp": null,
