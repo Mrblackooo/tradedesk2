@@ -1,5 +1,5 @@
 {
- "updated": 1797935515847,
+ "updated": 1797940801780,
  "riskPct": 0.5,
  "daily": {
   "max": 4,
@@ -93,14 +93,14 @@
    "sym": "LTCUSDT",
    "tf": "1h",
    "strat": "Incrocio SMA 20/50 SL1.5/TP3 ATR",
-   "dir": "SHORT",
-   "action": "ATTIVO",
-   "since": 1797847199999,
-   "price": 41.81,
-   "entry": 41.68,
-   "sl": 42.3962878476675,
-   "tp": 40.247424304664996,
-   "size": 29.1,
+   "dir": "FLAT",
+   "action": "FLAT (SL/TP colpito)",
+   "since": 1797937199999,
+   "price": 42.11,
+   "entry": null,
+   "sl": null,
+   "tp": null,
+   "size": null,
    "news": {
     "score": 0,
     "heads": []
@@ -113,8 +113,8 @@
    },
    "stage": "osservazione",
    "proof": {
-    "n": 2,
-    "avgR": 0.42
+    "n": 3,
+    "avgR": -0.08
    },
    "key": "LTCUSDT-1h-sma-20-50-1.5-3",
    "risk": 0.5,
@@ -128,7 +128,7 @@
    "dir": "FLAT",
    "action": "FLAT",
    "since": 1797897599999,
-   "price": 0.8648499846458435,
+   "price": 0.8646199703216553,
    "entry": null,
    "sl": null,
    "tp": null,
@@ -160,7 +160,7 @@
    "dir": "FLAT",
    "action": "FLAT (SL/TP colpito)",
    "since": 1797908399999,
-   "price": 444,
+   "price": 442.5,
    "entry": null,
    "sl": null,
    "tp": null,
@@ -192,7 +192,7 @@
    "dir": "FLAT",
    "action": "FLAT (SL/TP colpito)",
    "since": 1797526799999,
-   "price": 82.7300033569336,
+   "price": 82.81999969482422,
    "entry": null,
    "sl": null,
    "tp": null,
@@ -224,7 +224,7 @@
    "dir": "FLAT",
    "action": "FLAT (SL/TP colpito)",
    "since": 1797033599999,
-   "price": 1.2780369520187378,
+   "price": 1.2792959213256836,
    "entry": null,
    "sl": null,
    "tp": null,
@@ -256,7 +256,7 @@
    "dir": "FLAT",
    "action": "FLAT (SL/TP colpito)",
    "since": 1794329999999,
-   "price": 1.0704345703125,
+   "price": 1.0700910091400146,
    "entry": null,
    "sl": null,
    "tp": null,
@@ -283,10 +283,10 @@
   }
  ],
  "paper": {
-  "n": 63,
-  "wr": 0.413,
-  "avgR": -0.06,
-  "sumPct": 8.32
+  "n": 64,
+  "wr": 0.406,
+  "avgR": -0.07,
+  "sumPct": 6.44
  },
  "recent": [
   {
@@ -319,9 +319,13 @@
    "tp": 40.247424304664996,
    "slPct": 1.719,
    "t0": 1797847199999,
-   "status": "open",
+   "status": "sl",
    "news": 0,
-   "blackout": false
+   "blackout": false,
+   "exit": 42.3962878476675,
+   "t1": 1797933600000,
+   "pct": -1.879,
+   "r": -1.09
   },
   {
    "id": "USDCHF=X-1h-1797631199999",
