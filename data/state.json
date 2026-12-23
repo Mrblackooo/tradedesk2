@@ -1,9 +1,9 @@
 {
- "updated": 1798053705956,
+ "updated": 1798069614204,
  "riskPct": 0.5,
  "daily": {
   "max": 4,
-  "used": 1
+  "used": 2
  },
  "basket": {
   "updated": 1798021177898,
@@ -93,14 +93,14 @@
    "sym": "USDCHF=X",
    "tf": "1h",
    "strat": "Stagionalità oraria 30/60 SL1.5/TP2 ATR",
-   "dir": "FLAT",
-   "action": "FLAT",
-   "since": 1797980399999,
-   "price": 0.8656899929046631,
-   "entry": null,
-   "sl": null,
-   "tp": null,
-   "size": null,
+   "dir": "LONG",
+   "action": "ATTIVO",
+   "since": 1798063199999,
+   "price": 0.8653500080108643,
+   "entry": 0.8649399876594543,
+   "sl": 0.8636119617672432,
+   "tp": 0.8667106888490693,
+   "size": 325.6,
    "news": {
     "score": 0,
     "heads": []
@@ -128,7 +128,7 @@
    "dir": "FLAT",
    "action": "FLAT (SL/TP colpito)",
    "since": 1797980399999,
-   "price": 453.3,
+   "price": 454,
    "entry": null,
    "sl": null,
    "tp": null,
@@ -160,7 +160,7 @@
    "dir": "SHORT",
    "action": "ATTIVO",
    "since": 1798052399999,
-   "price": 42.83,
+   "price": 42.37,
    "entry": 42.74,
    "sl": 43.50656821180433,
    "tp": 41.206863576391356,
@@ -192,7 +192,7 @@
    "dir": "FLAT",
    "action": "FLAT (SL/TP colpito)",
    "since": 1797526799999,
-   "price": 80.87999725341797,
+   "price": 81.20999908447266,
    "entry": null,
    "sl": null,
    "tp": null,
@@ -224,7 +224,7 @@
    "dir": "FLAT",
    "action": "FLAT (SL/TP colpito)",
    "since": 1797033599999,
-   "price": 1.2751524448394775,
+   "price": 1.2750548124313354,
    "entry": null,
    "sl": null,
    "tp": null,
@@ -256,7 +256,7 @@
    "dir": "FLAT",
    "action": "FLAT (SL/TP colpito)",
    "since": 1794329999999,
-   "price": 1.0678056478500366,
+   "price": 1.0676915645599365,
    "entry": null,
    "sl": null,
    "tp": null,
@@ -289,6 +289,21 @@
   "sumPct": 6.44
  },
  "recent": [
+  {
+   "id": "USDCHF=X-1h-1798063199999",
+   "key": "USDCHF=X-1h-tod-30-60-1.5-2",
+   "sym": "USDCHF=X",
+   "tf": "1h",
+   "dir": "LONG",
+   "entry": 0.8649399876594543,
+   "sl": 0.8636119617672432,
+   "tp": 0.8667106888490693,
+   "slPct": 0.154,
+   "t0": 1798063199999,
+   "status": "open",
+   "news": 0,
+   "blackout": false
+  },
   {
    "id": "LTCUSDT-1h-1798052399999",
    "key": "LTCUSDT-1h-sma-20-50-1.5-3",
@@ -550,25 +565,6 @@
    "t1": 1796606268475,
    "pct": -0.057,
    "r": -0.12
-  },
-  {
-   "id": "USDCHF=X-1h-1796155199999",
-   "key": "USDCHF=X-1h-tod-25-120-3-4.5",
-   "sym": "USDCHF=X",
-   "tf": "1h",
-   "dir": "SHORT",
-   "entry": 0.8468300104141235,
-   "sl": 0.8507424634241157,
-   "tp": 0.8409613308991352,
-   "slPct": 0.462,
-   "t0": 1796155199999,
-   "status": "signal",
-   "news": 0,
-   "blackout": false,
-   "exit": 0.8486700057983398,
-   "t1": 1796203870731,
-   "pct": -0.241,
-   "r": -0.52
   }
  ]
 }
