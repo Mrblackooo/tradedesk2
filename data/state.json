@@ -1,5 +1,5 @@
 {
- "updated": 1798217365300,
+ "updated": 1798234869921,
  "riskPct": 0.5,
  "daily": {
   "max": 4,
@@ -128,7 +128,7 @@
    "dir": "FLAT",
    "action": "FLAT (SL/TP colpito)",
    "since": 1797980399999,
-   "price": 465.8,
+   "price": 468.7,
    "entry": null,
    "sl": null,
    "tp": null,
@@ -157,14 +157,14 @@
    "sym": "LTCUSDT",
    "tf": "1h",
    "strat": "Incrocio SMA 20/50 SL1.5/TP3 ATR",
-   "dir": "LONG",
-   "action": "ATTIVO",
-   "since": 1798070399999,
-   "price": 42.15,
-   "entry": 42.3,
-   "sl": 41.584620013116805,
-   "tp": 43.730759973766375,
-   "size": 29.6,
+   "dir": "FLAT",
+   "action": "FLAT (SL/TP colpito)",
+   "since": 1798232399999,
+   "price": 41.95,
+   "entry": null,
+   "sl": null,
+   "tp": null,
+   "size": null,
    "news": {
     "score": 0,
     "heads": []
