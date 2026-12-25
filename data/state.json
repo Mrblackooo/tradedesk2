@@ -1,9 +1,9 @@
 {
- "updated": 1798150422938,
+ "updated": 1798166341578,
  "riskPct": 0.5,
  "daily": {
   "max": 4,
-  "used": 1
+  "used": 0
  },
  "basket": {
   "updated": 1798108650891,
@@ -93,14 +93,14 @@
    "sym": "USDCHF=X",
    "tf": "1h",
    "strat": "Stagionalità oraria 30/60 SL1.5/TP2 ATR",
-   "dir": "LONG",
-   "action": "ATTIVO",
-   "since": 1798149599999,
-   "price": 0.8621500134468079,
-   "entry": 0.8621500134468079,
-   "sl": 0.8607615618982052,
-   "tp": 0.8640012821782781,
-   "size": 310.5,
+   "dir": "FLAT",
+   "action": "FLAT",
+   "since": 1798160399999,
+   "price": 0.8629000186920166,
+   "entry": null,
+   "sl": null,
+   "tp": null,
+   "size": null,
    "news": {
     "score": 0,
     "heads": []
@@ -113,8 +113,8 @@
    },
    "stage": "osservazione",
    "proof": {
-    "n": 6,
-    "avgR": -0.21
+    "n": 7,
+    "avgR": -0.12
    },
    "key": "USDCHF=X-1h-tod-30-60-1.5-2",
    "risk": 0.5,
@@ -128,7 +128,7 @@
    "dir": "FLAT",
    "action": "FLAT (SL/TP colpito)",
    "since": 1797980399999,
-   "price": 460.7,
+   "price": 465.3,
    "entry": null,
    "sl": null,
    "tp": null,
@@ -160,7 +160,7 @@
    "dir": "LONG",
    "action": "ATTIVO",
    "since": 1798070399999,
-   "price": 42.24,
+   "price": 42.33,
    "entry": 42.3,
    "sl": 41.58462001311681,
    "tp": 43.73075997376637,
@@ -192,7 +192,7 @@
    "dir": "FLAT",
    "action": "FLAT (SL/TP colpito)",
    "since": 1797033599999,
-   "price": 1.2798033952713013,
+   "price": 1.277955174446106,
    "entry": null,
    "sl": null,
    "tp": null,
@@ -283,10 +283,10 @@
   }
  ],
  "paper": {
-  "n": 66,
-  "wr": 0.409,
+  "n": 67,
+  "wr": 0.418,
   "avgR": -0.07,
-  "sumPct": 7.53
+  "sumPct": 7.6
  },
  "recent": [
   {
@@ -300,9 +300,13 @@
    "tp": 0.8640012821782781,
    "slPct": 0.161,
    "t0": 1798149599999,
-   "status": "open",
+   "status": "signal",
    "news": 0,
-   "blackout": false
+   "blackout": false,
+   "exit": 0.8629000186920166,
+   "t1": 1798166340565,
+   "pct": 0.063,
+   "r": 0.39
   },
   {
    "id": "USDCHF=X-1h-1798063199999",
