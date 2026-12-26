@@ -43,7 +43,7 @@
     "n": 413,
     "sharpeTest": 5.97
    },
-   "tested": "2026-12-25T10:41:52.876Z"
+   "tested": "2026-12-26T10:09:27.333Z"
   },
   {
    "sym": "BNBUSDT",
@@ -62,7 +62,7 @@
     "n": 17,
     "sharpeTest": 3.82
    },
-   "tested": "2026-12-25T10:41:52.877Z"
+   "tested": "2026-12-26T10:09:27.334Z"
   },
   {
    "sym": "LTCUSDT",
@@ -76,12 +76,12 @@
    "active": true,
    "adopted": "2026-12-11T19:43:21.198Z",
    "bt": {
-    "wrTest": 0.561,
-    "t": 1.51,
+    "wrTest": 0.537,
+    "t": 1.19,
     "n": 41,
-    "sharpeTest": 3.21
+    "sharpeTest": 2.55
    },
-   "tested": "2026-12-25T10:41:52.877Z"
+   "tested": "2026-12-26T10:09:27.334Z"
   },
   {
    "sym": "CL=F",
@@ -100,7 +100,7 @@
     "n": 20,
     "sharpeTest": 4.2
    },
-   "tested": "2026-12-25T10:41:52.877Z"
+   "tested": "2026-12-26T10:09:27.334Z"
   },
   {
    "sym": "GBPUSD=X",
@@ -119,7 +119,7 @@
     "n": 23,
     "sharpeTest": 1.24
    },
-   "tested": "2026-12-25T10:41:52.877Z"
+   "tested": "2026-12-26T10:09:27.334Z"
   },
   {
    "sym": "EURUSD=X",
@@ -138,12 +138,12 @@
     "n": 24,
     "sharpeTest": 2.4
    },
-   "tested": "2026-12-25T10:41:52.877Z"
+   "tested": "2026-12-26T10:09:27.334Z"
   }
  ],
- "scannedAt": "2026-12-25T10:41:52.877Z",
+ "scannedAt": "2026-12-26T10:09:27.334Z",
  "basket": {
-  "updated": 1798195602112,
+  "updated": 1798280047513,
   "entries": 0,
   "perDay": 0,
   "label": "",
@@ -153,11 +153,11 @@
     "basket": "crypto",
     "tf": "15m",
     "label": "Breakout 100 SL3/TP4.5 ATR",
-    "t": 0.03,
-    "trades": 1211,
+    "t": 0.13,
+    "trades": 1226,
     "breadth": [
-     0,
-     25
+     5,
+     35
     ],
     "ok": false,
     "why": [
@@ -170,11 +170,11 @@
    {
     "basket": "crypto",
     "tf": "30m",
-    "label": "RSI 30/80 SL3/TP4.5 ATR",
-    "t": 1.28,
-    "trades": 309,
+    "label": "RSI 20/80 SL3/TP4.5 ATR",
+    "t": 1.34,
+    "trades": 184,
     "breadth": [
-     40,
+     25,
      60
     ],
     "ok": false,
@@ -189,11 +189,11 @@
     "basket": "crypto",
     "tf": "1h",
     "label": "Breakout 30 SL1.5/TP2 ATR",
-    "t": 2.87,
-    "trades": 542,
+    "t": 2.9,
+    "trades": 540,
     "breadth": [
      5,
-     80
+     75
     ],
     "ok": false,
     "why": [

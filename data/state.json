@@ -1,12 +1,12 @@
 {
- "updated": 1798271574386,
+ "updated": 1798280178709,
  "riskPct": 0.5,
  "daily": {
   "max": 4,
   "used": 0
  },
  "basket": {
-  "updated": 1798195602112,
+  "updated": 1798280047513,
   "entries": 0,
   "perDay": 0,
   "label": "",
@@ -16,11 +16,11 @@
     "basket": "crypto",
     "tf": "15m",
     "label": "Breakout 100 SL3/TP4.5 ATR",
-    "t": 0.03,
-    "trades": 1211,
+    "t": 0.13,
+    "trades": 1226,
     "breadth": [
-     0,
-     25
+     5,
+     35
     ],
     "ok": false,
     "why": [
@@ -33,11 +33,11 @@
    {
     "basket": "crypto",
     "tf": "30m",
-    "label": "RSI 30/80 SL3/TP4.5 ATR",
-    "t": 1.28,
-    "trades": 309,
+    "label": "RSI 20/80 SL3/TP4.5 ATR",
+    "t": 1.34,
+    "trades": 184,
     "breadth": [
-     40,
+     25,
      60
     ],
     "ok": false,
@@ -52,11 +52,11 @@
     "basket": "crypto",
     "tf": "1h",
     "label": "Breakout 30 SL1.5/TP2 ATR",
-    "t": 2.87,
-    "trades": 542,
+    "t": 2.9,
+    "trades": 540,
     "breadth": [
      5,
-     80
+     75
     ],
     "ok": false,
     "why": [
@@ -86,7 +86,7 @@
  },
  "blackout": null,
  "minPaper": 10,
- "scannedAt": "2026-12-25T10:41:52.877Z",
+ "scannedAt": "2026-12-26T10:09:27.334Z",
  "briefing": null,
  "signals": [
   {
@@ -128,7 +128,7 @@
    "dir": "FLAT",
    "action": "FLAT (SL/TP colpito)",
    "since": 1797980399999,
-   "price": 464.6,
+   "price": 463.7,
    "entry": null,
    "sl": null,
    "tp": null,
@@ -160,7 +160,7 @@
    "dir": "SHORT",
    "action": "ATTIVO",
    "since": 1798235999999,
-   "price": 41.64,
+   "price": 41.88,
    "entry": 42,
    "sl": 42.582889840034035,
    "tp": 40.83422031993194,
@@ -170,10 +170,10 @@
     "heads": []
    },
    "bt": {
-    "wrTest": 0.561,
-    "t": 1.51,
+    "wrTest": 0.537,
+    "t": 1.19,
     "n": 41,
-    "sharpeTest": 3.21
+    "sharpeTest": 2.55
    },
    "stage": "osservazione",
    "proof": {
