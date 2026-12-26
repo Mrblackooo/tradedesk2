@@ -1,5 +1,5 @@
 {
- "updated": 1798249873181,
+ "updated": 1798271574386,
  "riskPct": 0.5,
  "daily": {
   "max": 4,
@@ -128,7 +128,7 @@
    "dir": "FLAT",
    "action": "FLAT (SL/TP colpito)",
    "since": 1797980399999,
-   "price": 467.6,
+   "price": 464.6,
    "entry": null,
    "sl": null,
    "tp": null,
@@ -160,7 +160,7 @@
    "dir": "SHORT",
    "action": "ATTIVO",
    "since": 1798235999999,
-   "price": 42.34,
+   "price": 41.64,
    "entry": 42,
    "sl": 42.582889840034035,
    "tp": 40.83422031993194,
