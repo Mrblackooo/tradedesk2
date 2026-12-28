@@ -1,9 +1,9 @@
 {
- "updated": 1798458665205,
+ "updated": 1798474795358,
  "riskPct": 0.5,
  "daily": {
   "max": 4,
-  "used": 0
+  "used": 1
  },
  "basket": {
   "updated": 1798458478354,
@@ -96,7 +96,7 @@
    "dir": "FLAT",
    "action": "FLAT",
    "since": 1798160399999,
-   "price": 0.8650500178337097,
+   "price": 0.864329993724823,
    "entry": null,
    "sl": null,
    "tp": null,
@@ -128,7 +128,7 @@
    "dir": "FLAT",
    "action": "FLAT (SL/TP colpito)",
    "since": 1798441199999,
-   "price": 455.3,
+   "price": 458.3,
    "entry": null,
    "sl": null,
    "tp": null,
@@ -157,14 +157,14 @@
    "sym": "CL=F",
    "tf": "1h",
    "strat": "Breakout 80 SL3/TP4.5 ATR",
-   "dir": "FLAT",
-   "action": "FLAT (SL/TP colpito)",
-   "since": 1797526799999,
-   "price": 81.2300033569336,
-   "entry": null,
-   "sl": null,
-   "tp": null,
-   "size": null,
+   "dir": "SHORT",
+   "action": "ATTIVO",
+   "since": 1798473599999,
+   "price": 79.5999984741211,
+   "entry": 79.5199966430664,
+   "sl": 81.35157882315403,
+   "tp": 76.77262337293496,
+   "size": 21.7,
    "news": {
     "score": 0,
     "heads": []
@@ -192,7 +192,7 @@
    "dir": "FLAT",
    "action": "FLAT (SL/TP colpito)",
    "since": 1797033599999,
-   "price": 1.2771881818771362,
+   "price": 1.2770413160324097,
    "entry": null,
    "sl": null,
    "tp": null,
@@ -224,7 +224,7 @@
    "dir": "FLAT",
    "action": "FLAT",
    "since": 1798343999999,
-   "price": 0.04708,
+   "price": 0.04694,
    "entry": null,
    "sl": null,
    "tp": null,
@@ -256,7 +256,7 @@
    "dir": "FLAT",
    "action": "FLAT (SL/TP colpito)",
    "since": 1794329999999,
-   "price": 1.0680338144302368,
+   "price": 1.0676915645599365,
    "entry": null,
    "sl": null,
    "tp": null,
@@ -289,6 +289,21 @@
   "sumPct": 7.6
  },
  "recent": [
+  {
+   "id": "CL=F-1h-1798473599999",
+   "key": "CL=F-1h-brk-80-0-3-4.5",
+   "sym": "CL=F",
+   "tf": "1h",
+   "dir": "SHORT",
+   "entry": 79.5199966430664,
+   "sl": 81.35157882315403,
+   "tp": 76.77262337293496,
+   "slPct": 2.303,
+   "t0": 1798473599999,
+   "status": "open",
+   "news": 0,
+   "blackout": false
+  },
   {
    "id": "USDCHF=X-1h-1798149599999",
    "key": "USDCHF=X-1h-tod-30-60-1.5-2",
@@ -554,25 +569,6 @@
    "t1": 1796605200000,
    "pct": -1.46,
    "r": -1.04
-  },
-  {
-   "id": "GC=F-1h-1796425197999",
-   "key": "GC=F-1h-sma-15-30-2-4",
-   "sym": "GC=F",
-   "tf": "1h",
-   "dir": "LONG",
-   "entry": 3820.10009765625,
-   "sl": 3777.905823011275,
-   "tp": 3904.4886469462,
-   "slPct": 1.105,
-   "t0": 1796425197999,
-   "status": "signal",
-   "news": 0,
-   "blackout": false,
-   "exit": 3783.300048828125,
-   "t1": 1796472732653,
-   "pct": -1.023,
-   "r": -0.93
   }
  ]
 }
