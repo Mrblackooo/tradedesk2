@@ -1,5 +1,5 @@
 {
- "updated": 1798628510606,
+ "updated": 1798652247603,
  "riskPct": 0.5,
  "daily": {
   "max": 4,
@@ -93,14 +93,14 @@
    "sym": "CL=F",
    "tf": "1h",
    "strat": "Breakout 80 SL3/TP4.5 ATR",
-   "dir": "SHORT",
-   "action": "ATTIVO",
-   "since": 1798473599999,
-   "price": 77.2699966430664,
-   "entry": 79.5199966430664,
-   "sl": 81.35153915233798,
-   "tp": 76.77268287915905,
-   "size": 21.7,
+   "dir": "FLAT",
+   "action": "FLAT (SL/TP colpito)",
+   "since": 1798631999999,
+   "price": 76.88999938964844,
+   "entry": null,
+   "sl": null,
+   "tp": null,
+   "size": null,
    "news": {
     "score": 0,
     "heads": []
@@ -113,7 +113,7 @@
    },
    "stage": "osservazione",
    "proof": {
-    "n": 1,
+    "n": 2,
     "avgR": 1.47
    },
    "key": "CL=F-1h-brk-80-0-3-4.5",
@@ -128,7 +128,7 @@
    "dir": "FLAT",
    "action": "FLAT",
    "since": 1798588799999,
-   "price": 0.8675000071525574,
+   "price": 0.8685200214385986,
    "entry": null,
    "sl": null,
    "tp": null,
@@ -160,7 +160,7 @@
    "dir": "FLAT",
    "action": "FLAT (SL/TP colpito)",
    "since": 1798441199999,
-   "price": 461.8,
+   "price": 458,
    "entry": null,
    "sl": null,
    "tp": null,
@@ -192,7 +192,7 @@
    "dir": "FLAT",
    "action": "FLAT (SL/TP colpito)",
    "since": 1797033599999,
-   "price": 1.2713426351547241,
+   "price": 1.270599603652954,
    "entry": null,
    "sl": null,
    "tp": null,
@@ -224,7 +224,7 @@
    "dir": "FLAT",
    "action": "FLAT (SL/TP colpito)",
    "since": 1794329999999,
-   "price": 1.0614584684371948,
+   "price": 1.06022047996521,
    "entry": null,
    "sl": null,
    "tp": null,
@@ -256,7 +256,7 @@
    "dir": "FLAT",
    "action": "FLAT",
    "since": 1798343999999,
-   "price": 0.04694,
+   "price": 0.04631,
    "entry": null,
    "sl": null,
    "tp": null,
@@ -283,10 +283,10 @@
   }
  ],
  "paper": {
-  "n": 68,
-  "wr": 0.412,
-  "avgR": -0.08,
-  "sumPct": 7.41
+  "n": 69,
+  "wr": 0.42,
+  "avgR": -0.06,
+  "sumPct": 10.8
  },
  "recent": [
   {
@@ -319,9 +319,13 @@
    "tp": 76.77262337293496,
    "slPct": 2.303,
    "t0": 1798473599999,
-   "status": "open",
+   "status": "tp",
    "news": 0,
-   "blackout": false
+   "blackout": false,
+   "exit": 76.77262337293496,
+   "t1": 1798628400000,
+   "pct": 3.395,
+   "r": 1.47
   },
   {
    "id": "USDCHF=X-1h-1798149599999",
