@@ -1,9 +1,9 @@
 {
- "updated": 1798582156076,
+ "updated": 1798598852809,
  "riskPct": 0.5,
  "daily": {
   "max": 4,
-  "used": 1
+  "used": 0
  },
  "basket": {
   "updated": 1798542902290,
@@ -96,7 +96,7 @@
    "dir": "SHORT",
    "action": "ATTIVO",
    "since": 1798473599999,
-   "price": 78.76000213623047,
+   "price": 78.2300033569336,
    "entry": 79.5199966430664,
    "sl": 81.35157882315403,
    "tp": 76.77262337293496,
@@ -125,14 +125,14 @@
    "sym": "USDCHF=X",
    "tf": "1h",
    "strat": "Stagionalità oraria 30/60 SL1.5/TP2 ATR",
-   "dir": "LONG",
-   "action": "ATTIVO",
-   "since": 1798581599999,
-   "price": 0.867579996585846,
-   "entry": 0.868149995803833,
-   "sl": 0.8665599811426229,
-   "tp": 0.8702700153521131,
-   "size": 273,
+   "dir": "FLAT",
+   "action": "FLAT",
+   "since": 1798588799999,
+   "price": 0.8667100071907043,
+   "entry": null,
+   "sl": null,
+   "tp": null,
+   "size": null,
    "news": {
     "score": 0,
     "heads": []
@@ -145,8 +145,8 @@
    },
    "stage": "osservazione",
    "proof": {
-    "n": 7,
-    "avgR": -0.12
+    "n": 8,
+    "avgR": -0.24
    },
    "key": "USDCHF=X-1h-tod-30-60-1.5-2",
    "risk": 0.5,
@@ -160,7 +160,7 @@
    "dir": "FLAT",
    "action": "FLAT (SL/TP colpito)",
    "since": 1798441199999,
-   "price": 458.2,
+   "price": 455.1,
    "entry": null,
    "sl": null,
    "tp": null,
@@ -192,7 +192,7 @@
    "dir": "FLAT",
    "action": "FLAT (SL/TP colpito)",
    "since": 1797033599999,
-   "price": 1.274128794670105,
+   "price": 1.273236632347107,
    "entry": null,
    "sl": null,
    "tp": null,
@@ -224,7 +224,7 @@
    "dir": "FLAT",
    "action": "FLAT (SL/TP colpito)",
    "since": 1794329999999,
-   "price": 1.062134861946106,
+   "price": 1.0630381107330322,
    "entry": null,
    "sl": null,
    "tp": null,
@@ -256,7 +256,7 @@
    "dir": "FLAT",
    "action": "FLAT",
    "since": 1798343999999,
-   "price": 0.04627,
+   "price": 0.04594,
    "entry": null,
    "sl": null,
    "tp": null,
@@ -283,10 +283,10 @@
   }
  ],
  "paper": {
-  "n": 67,
-  "wr": 0.418,
-  "avgR": -0.07,
-  "sumPct": 7.6
+  "n": 68,
+  "wr": 0.412,
+  "avgR": -0.08,
+  "sumPct": 7.41
  },
  "recent": [
   {
@@ -300,9 +300,13 @@
    "tp": 0.8702700153521131,
    "slPct": 0.183,
    "t0": 1798581599999,
-   "status": "open",
+   "status": "signal",
    "news": 0,
-   "blackout": false
+   "blackout": false,
+   "exit": 0.8667100071907043,
+   "t1": 1798598851951,
+   "pct": -0.19,
+   "r": -1.04
   },
   {
    "id": "CL=F-1h-1798473599999",
