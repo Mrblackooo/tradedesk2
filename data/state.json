@@ -1,12 +1,12 @@
 {
- "updated": 1798688283483,
+ "updated": 1798715675799,
  "riskPct": 0.5,
  "daily": {
   "max": 4,
   "used": 0
  },
  "basket": {
-  "updated": 1798628320201,
+  "updated": 1798715524625,
   "entries": 0,
   "perDay": 0,
   "label": "",
@@ -16,11 +16,11 @@
     "basket": "crypto",
     "tf": "15m",
     "label": "Breakout 100 SL3/TP4.5 ATR",
-    "t": 0.21,
-    "trades": 1236,
+    "t": 0.12,
+    "trades": 1247,
     "breadth": [
      0,
-     35
+     30
     ],
     "ok": false,
     "why": [
@@ -34,8 +34,8 @@
     "basket": "crypto",
     "tf": "30m",
     "label": "RSI 20/80 SL3/TP4.5 ATR",
-    "t": 1.53,
-    "trades": 189,
+    "t": 1.5,
+    "trades": 192,
     "breadth": [
      20,
      60
@@ -51,12 +51,12 @@
    {
     "basket": "crypto",
     "tf": "1h",
-    "label": "RSI 25/70 SL3/TP4.5 ATR",
-    "t": 2.65,
-    "trades": 226,
+    "label": "Breakout 30 SL1.5/TP2 ATR",
+    "t": 2.79,
+    "trades": 536,
     "breadth": [
-     45,
-     75
+     5,
+     80
     ],
     "ok": false,
     "why": [
@@ -69,7 +69,7 @@
     "basket": "forex",
     "tf": "1h",
     "label": "RSI nel trend 30/200 SL1.5/TP3 ATR",
-    "t": 2.93,
+    "t": 2.92,
     "trades": 108,
     "breadth": [
      60,
@@ -86,41 +86,9 @@
  },
  "blackout": null,
  "minPaper": 10,
- "scannedAt": "2026-12-30T10:52:07.947Z",
+ "scannedAt": "2026-12-31T11:06:48.886Z",
  "briefing": null,
  "signals": [
-  {
-   "sym": "CL=F",
-   "tf": "1h",
-   "strat": "Breakout 80 SL3/TP4.5 ATR",
-   "dir": "FLAT",
-   "action": "FLAT (SL/TP colpito)",
-   "since": 1798631999999,
-   "price": 78.87999725341797,
-   "entry": null,
-   "sl": null,
-   "tp": null,
-   "size": null,
-   "news": {
-    "score": 0,
-    "heads": []
-   },
-   "bt": {
-    "wrTest": 0.762,
-    "t": 3.45,
-    "n": 21,
-    "sharpeTest": 4.77
-   },
-   "stage": "osservazione",
-   "proof": {
-    "n": 2,
-    "avgR": 1.47
-   },
-   "key": "CL=F-1h-brk-80-0-3-4.5",
-   "risk": 0.5,
-   "strength": 0,
-   "conf": null
-  },
   {
    "sym": "USDCHF=X",
    "tf": "1h",
@@ -128,7 +96,7 @@
    "dir": "FLAT",
    "action": "FLAT",
    "since": 1798675199999,
-   "price": 0.8693100214004517,
+   "price": 0.8718199729919434,
    "entry": null,
    "sl": null,
    "tp": null,
@@ -138,10 +106,10 @@
     "heads": []
    },
    "bt": {
-    "wrTest": 0.662,
-    "t": 5.28,
+    "wrTest": 0.667,
+    "t": 5.47,
     "n": 414,
-    "sharpeTest": 6.4
+    "sharpeTest": 6.6
    },
    "stage": "osservazione",
    "proof": {
@@ -157,23 +125,23 @@
    "sym": "BNBUSDT",
    "tf": "1h",
    "strat": "RSI 35/70 SL1.5/TP2 ATR",
-   "dir": "SHORT",
-   "action": "ATTIVO",
-   "since": 1798678799999,
-   "price": 476.4,
-   "entry": 471.6,
-   "sl": 476.9380097227481,
-   "tp": 464.48265370300254,
-   "size": 44.2,
+   "dir": "FLAT",
+   "action": "FLAT (SL/TP colpito)",
+   "since": 1798689599999,
+   "price": 474.9,
+   "entry": null,
+   "sl": null,
+   "tp": null,
+   "size": null,
    "news": {
     "score": 0,
     "heads": []
    },
    "bt": {
-    "wrTest": 0.667,
-    "t": 1.62,
-    "n": 18,
-    "sharpeTest": 3.38
+    "wrTest": 0.632,
+    "t": 1.34,
+    "n": 19,
+    "sharpeTest": 2.87
    },
    "stage": "osservazione",
    "proof": {
@@ -186,13 +154,45 @@
    "conf": null
   },
   {
+   "sym": "CL=F",
+   "tf": "1h",
+   "strat": "Breakout 80 SL3/TP4.5 ATR",
+   "dir": "FLAT",
+   "action": "FLAT (SL/TP colpito)",
+   "since": 1798631999999,
+   "price": 80.55000305175781,
+   "entry": null,
+   "sl": null,
+   "tp": null,
+   "size": null,
+   "news": {
+    "score": 0,
+    "heads": []
+   },
+   "bt": {
+    "wrTest": 0.762,
+    "t": 3.6,
+    "n": 21,
+    "sharpeTest": 4.72
+   },
+   "stage": "osservazione",
+   "proof": {
+    "n": 2,
+    "avgR": 1.47
+   },
+   "key": "CL=F-1h-brk-80-0-3-4.5",
+   "risk": 0.5,
+   "strength": 0,
+   "conf": null
+  },
+  {
    "sym": "GBPUSD=X",
    "tf": "1d",
    "strat": "Incrocio SMA 15/30 SL1/TP2 ATR",
    "dir": "FLAT",
    "action": "FLAT (SL/TP colpito)",
    "since": 1797033599999,
-   "price": 1.2700024843215942,
+   "price": 1.2712295055389404,
    "entry": null,
    "sl": null,
    "tp": null,
@@ -224,7 +224,7 @@
    "dir": "FLAT",
    "action": "FLAT (SL/TP colpito)",
    "since": 1794329999999,
-   "price": 1.0599957704544067,
+   "price": 1.0593219995498657,
    "entry": null,
    "sl": null,
    "tp": null,
@@ -234,10 +234,10 @@
     "heads": []
    },
    "bt": {
-    "wrTest": 0.522,
-    "t": 1.29,
-    "n": 23,
-    "sharpeTest": 1.84
+    "wrTest": 0.5,
+    "t": 1.19,
+    "n": 22,
+    "sharpeTest": 1.71
    },
    "stage": "osservazione",
    "proof": {
@@ -256,7 +256,7 @@
    "dir": "FLAT",
    "action": "FLAT",
    "since": 1798343999999,
-   "price": 0.04798,
+   "price": 0.04795,
    "entry": null,
    "sl": null,
    "tp": null,
