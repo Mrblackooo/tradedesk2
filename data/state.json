@@ -1,9 +1,9 @@
 {
- "updated": 1798671546597,
+ "updated": 1798688283483,
  "riskPct": 0.5,
  "daily": {
   "max": 4,
-  "used": 1
+  "used": 0
  },
  "basket": {
   "updated": 1798628320201,
@@ -96,7 +96,7 @@
    "dir": "FLAT",
    "action": "FLAT (SL/TP colpito)",
    "since": 1798631999999,
-   "price": 77.43000030517578,
+   "price": 78.87999725341797,
    "entry": null,
    "sl": null,
    "tp": null,
@@ -125,14 +125,14 @@
    "sym": "USDCHF=X",
    "tf": "1h",
    "strat": "Stagionalità oraria 30/60 SL1.5/TP2 ATR",
-   "dir": "LONG",
-   "action": "ATTIVO",
-   "since": 1798667999999,
-   "price": 0.8677499890327454,
-   "entry": 0.8679199814796448,
-   "sl": 0.8661325321354142,
-   "tp": 0.8703032472719522,
-   "size": 242.8,
+   "dir": "FLAT",
+   "action": "FLAT",
+   "since": 1798675199999,
+   "price": 0.8693100214004517,
+   "entry": null,
+   "sl": null,
+   "tp": null,
+   "size": null,
    "news": {
     "score": 0,
     "heads": []
@@ -145,8 +145,8 @@
    },
    "stage": "osservazione",
    "proof": {
-    "n": 8,
-    "avgR": -0.24
+    "n": 9,
+    "avgR": -0.14
    },
    "key": "USDCHF=X-1h-tod-30-60-1.5-2",
    "risk": 0.5,
@@ -157,14 +157,14 @@
    "sym": "BNBUSDT",
    "tf": "1h",
    "strat": "RSI 35/70 SL1.5/TP2 ATR",
-   "dir": "FLAT",
-   "action": "FLAT (SL/TP colpito)",
-   "since": 1798441199999,
-   "price": 461.4,
-   "entry": null,
-   "sl": null,
-   "tp": null,
-   "size": null,
+   "dir": "SHORT",
+   "action": "ATTIVO",
+   "since": 1798678799999,
+   "price": 476.4,
+   "entry": 471.6,
+   "sl": 476.9380097227481,
+   "tp": 464.48265370300254,
+   "size": 44.2,
    "news": {
     "score": 0,
     "heads": []
@@ -192,7 +192,7 @@
    "dir": "FLAT",
    "action": "FLAT (SL/TP colpito)",
    "since": 1797033599999,
-   "price": 1.2706480026245117,
+   "price": 1.2700024843215942,
    "entry": null,
    "sl": null,
    "tp": null,
@@ -224,7 +224,7 @@
    "dir": "FLAT",
    "action": "FLAT (SL/TP colpito)",
    "since": 1794329999999,
-   "price": 1.05988347530365,
+   "price": 1.0599957704544067,
    "entry": null,
    "sl": null,
    "tp": null,
@@ -256,7 +256,7 @@
    "dir": "FLAT",
    "action": "FLAT",
    "since": 1798343999999,
-   "price": 0.04662,
+   "price": 0.04798,
    "entry": null,
    "sl": null,
    "tp": null,
@@ -283,10 +283,10 @@
   }
  ],
  "paper": {
-  "n": 69,
-  "wr": 0.42,
-  "avgR": -0.06,
-  "sumPct": 10.8
+  "n": 70,
+  "wr": 0.429,
+  "avgR": -0.05,
+  "sumPct": 10.94
  },
  "recent": [
   {
@@ -300,9 +300,13 @@
    "tp": 0.8703032472719522,
    "slPct": 0.206,
    "t0": 1798667999999,
-   "status": "open",
+   "status": "signal",
    "news": 0,
-   "blackout": false
+   "blackout": false,
+   "exit": 0.8693100214004517,
+   "t1": 1798688282148,
+   "pct": 0.136,
+   "r": 0.66
   },
   {
    "id": "USDCHF=X-1h-1798581599999",
