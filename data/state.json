@@ -1,5 +1,5 @@
 {
- "updated": 1798762966216,
+ "updated": 1798788763357,
  "riskPct": 0.5,
  "daily": {
   "max": 4,
@@ -93,14 +93,14 @@
    "sym": "USDCHF=X",
    "tf": "1h",
    "strat": "Stagionalità oraria 30/60 SL1.5/TP2 ATR",
-   "dir": "LONG",
-   "action": "ATTIVO",
-   "since": 1798757995999,
-   "price": 0.8739500045776367,
-   "entry": 0.8739500045776367,
-   "sl": 0.8720463151877359,
-   "tp": 0.8764882570975044,
-   "size": 229.5,
+   "dir": "FLAT",
+   "action": "FLAT",
+   "since": 1798775999999,
+   "price": 0.8743399977684021,
+   "entry": null,
+   "sl": null,
+   "tp": null,
+   "size": null,
    "news": {
     "score": 0,
     "heads": []
@@ -111,10 +111,10 @@
     "n": 414,
     "sharpeTest": 6.6
    },
-   "stage": "osservazione",
+   "stage": "sospesa",
    "proof": {
-    "n": 9,
-    "avgR": -0.14
+    "n": 10,
+    "avgR": -0.11
    },
    "key": "USDCHF=X-1h-tod-30-60-1.5-2",
    "risk": 0.5,
@@ -128,7 +128,7 @@
    "dir": "FLAT",
    "action": "FLAT (SL/TP colpito)",
    "since": 1798689599999,
-   "price": 464.2,
+   "price": 462.1,
    "entry": null,
    "sl": null,
    "tp": null,
@@ -192,7 +192,7 @@
    "dir": "FLAT",
    "action": "FLAT (SL/TP colpito)",
    "since": 1797033599999,
-   "price": 1.2700831890106201,
+   "price": 1.266688585281372,
    "entry": null,
    "sl": null,
    "tp": null,
@@ -224,7 +224,7 @@
    "dir": "FLAT",
    "action": "FLAT (SL/TP colpito)",
    "since": 1794329999999,
-   "price": 1.0539628267288208,
+   "price": 1.0551862716674805,
    "entry": null,
    "sl": null,
    "tp": null,
@@ -256,7 +256,7 @@
    "dir": "FLAT",
    "action": "FLAT",
    "since": 1798343999999,
-   "price": 0.04624,
+   "price": 0.04646,
    "entry": null,
    "sl": null,
    "tp": null,
@@ -283,10 +283,10 @@
   }
  ],
  "paper": {
-  "n": 70,
-  "wr": 0.429,
+  "n": 71,
+  "wr": 0.437,
   "avgR": -0.05,
-  "sumPct": 10.94
+  "sumPct": 10.96
  },
  "recent": [
   {
@@ -300,9 +300,13 @@
    "tp": 0.8764882570975044,
    "slPct": 0.218,
    "t0": 1798757995999,
-   "status": "open",
+   "status": "signal",
    "news": 0,
-   "blackout": false
+   "blackout": false,
+   "exit": 0.8743399977684021,
+   "t1": 1798788761517,
+   "pct": 0.021,
+   "r": 0.1
   },
   {
    "id": "USDCHF=X-1h-1798667999999",
