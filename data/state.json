@@ -1,9 +1,9 @@
 {
- "updated": 1798841320647,
+ "updated": 1798857866391,
  "riskPct": 0.5,
  "daily": {
   "max": 4,
-  "used": 1
+  "used": 0
  },
  "basket": {
   "updated": 1798802338641,
@@ -125,14 +125,14 @@
    "sym": "BNBUSDT",
    "tf": "1h",
    "strat": "RSI 35/70 SL1.5/TP2 ATR",
-   "dir": "LONG",
-   "action": "ATTIVO",
-   "since": 1798840799999,
-   "price": 452.9,
-   "entry": 454.5,
-   "sl": 449.8462153890751,
-   "tp": 460.70504614789985,
-   "size": 48.8,
+   "dir": "FLAT",
+   "action": "FLAT (SL/TP colpito)",
+   "since": 1798844399999,
+   "price": 449.6,
+   "entry": null,
+   "sl": null,
+   "tp": null,
+   "size": null,
    "news": {
     "score": 0,
     "heads": []
@@ -145,8 +145,8 @@
    },
    "stage": "osservazione",
    "proof": {
-    "n": 0,
-    "avgR": null
+    "n": 1,
+    "avgR": -1.16
    },
    "key": "BNBUSDT-1h-rsi-35-70-1.5-2",
    "risk": 0.5,
@@ -192,7 +192,7 @@
    "dir": "FLAT",
    "action": "FLAT (SL/TP colpito)",
    "since": 1797033599999,
-   "price": 1.2677003145217896,
+   "price": 1.2700831890106201,
    "entry": null,
    "sl": null,
    "tp": null,
@@ -256,7 +256,7 @@
    "dir": "FLAT",
    "action": "FLAT",
    "since": 1798343999999,
-   "price": 0.04437,
+   "price": 0.04401,
    "entry": null,
    "sl": null,
    "tp": null,
@@ -283,10 +283,10 @@
   }
  ],
  "paper": {
-  "n": 71,
-  "wr": 0.437,
-  "avgR": -0.05,
-  "sumPct": 10.96
+  "n": 72,
+  "wr": 0.431,
+  "avgR": -0.06,
+  "sumPct": 9.77
  },
  "recent": [
   {
@@ -300,9 +300,13 @@
    "tp": 460.70504614789985,
    "slPct": 1.024,
    "t0": 1798840799999,
-   "status": "open",
+   "status": "sl",
    "news": 0,
-   "blackout": false
+   "blackout": false,
+   "exit": 449.8462153890751,
+   "t1": 1798840800000,
+   "pct": -1.184,
+   "r": -1.16
   },
   {
    "id": "USDCHF=X-1h-1798757995999",
